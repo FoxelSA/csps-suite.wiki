@@ -14,6 +14,15 @@ The following features are related to operation on processed camera logs-files t
 * [csps-query](csps-query_beta 0.1) <br>
 * [csps-view](csps-view_beta 0.1) <br>
 
+The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
+
+* [csps-elphel-audit](csps-elphel-audit_beta 0.1) <br>
+* [csps-elphel-cat](csps-elphel-cat_beta 0.1) <br>
+* [csps-elphel-decompose](csps-elphel-decompose_beta 0.1) <br>
+* [csps-elphel-extract](csps-elphel-extract_beta 0.1) <br>
+* [csps-elphel-recompose](csps-elphel-recompose_beta 0.1) <br>
+* [csps-elphel-validate](csps-elphel-validate_beta 0.1) <br>
+
 ## Development
 
 The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the state of the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
