@@ -2,7 +2,7 @@
 
 This page gives access to development history. It gives the added features according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Alpha - Current (master)**
+**Beta 0.1 - Current (master)**
 
 Addition : [csps-elphel-audit](csps-elphel-audit_beta 0.1) <br>
 Addition : [csps-elphel-cat](csps-elphel-cat_beta 0.1) <br>
