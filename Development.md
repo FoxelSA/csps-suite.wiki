@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.1 - Current (master)**
 
-Document : [Home page of release 0.1 (master)](Home_beta 0.1) <br>
+Document : [Home page of release 0.1 (v0.1)](Home_beta 0.1) <br>
 Addition : [csps-elphel-audit](csps-elphel-audit_beta 0.1) <br>
 Addition : [csps-elphel-cat](csps-elphel-cat_beta 0.1) <br>
 Addition : [csps-elphel-decompose](csps-elphel-decompose_beta 0.1) <br>
