@@ -28,9 +28,7 @@ The _csps-suite_ comes with the following dependencies :
 
 * __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)> (provided as sub-module)
 
-Documentation is build using doxygen : 
-
-* __doxygen__ <[Doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+Documentation is build using doxygen.
 
 ## Compilation
 
