@@ -1,0 +1,54 @@
+## Overview
+
+The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect IMU-events based event-logger timestamp anomalous interval. As anomaly is detected, the software creates different files to separates the content of logs-file. This operation is usually performed before recomposition of logs-files.
+
+This software, because of its function, allows to detect bad formated logs-file records. As a results, bad records are naturally separated from the valid data.
+
+## Usage
+
+The _csps-elphel-decompose_ software expect the following parameters : 
+
+    --raw/-r
+
+    Path to the directory that contains the logs-files to decompose.
+
+    --decomposed/-d
+
+    Path to the directory that recieves the logs-files resulting from
+    decomposition process.
+
+    --interval/-i
+
+    Interval, in floating point seconds, between two IMU-events timestamp
+    that trigger a decomposition.
+
+## Demonstration
+
+Considering logs-files coming from and [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the software output is given by : 
+
+    Decomposing : eyesis4pi.log-00001
+      log-decomposition.log-00001
+    Decomposing : eyesis4pi.log-00002
+      log-decomposition.log-00002
+    Decomposing : eyesis4pi.log-00003
+      log-decomposition.log-00003
+      log-decomposition.log-00004 (Pure  )
+    Decomposing : eyesis4pi.log-00004
+      log-decomposition.log-00005
+    ...
+
+It means that the _eyesis4pi.log-00001_, _eyesis4pi.log-00002_ and _eyesis4pi.log-00004_ are not decomposed through this process. Nevertheless, a copy of each file is dumped in the output directory using the displayed name.
+
+For the _eyesis4pi.log-00003_ logs-file, a decomposition occurs and two files are created in the output directory and named as indicated in the illustrated software output. The _Pure_ indicates that the split occurs between two successive IMU-events, in other words, wihtout loss of events of another type.
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
