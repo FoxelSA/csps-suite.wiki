@@ -4,11 +4,9 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 ## Presentation
 
-The _csps-suite_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1), scheduled on 28th November 2014.
-
 ## Development
 
-The _csps-suite_ is currently in beta 0.1 (master). The master branch contains the state of the beta 0.1 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the state of the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
