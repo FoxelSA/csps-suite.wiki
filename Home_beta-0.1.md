@@ -11,17 +11,17 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 The following features are related to operation on processed camera logs-files through CSPS such as query on position and orientation and overall results 3D-visualization : 
 
 * [Camera sensor frustum intersection detection](csps-frustum_beta 0.1) <br>
-* [Query on CSPS-processed logs-files simple interface](csps-query_beta 0.1) <br>
-* [CSPS processing results 3D-visualization](csps-view_beta 0.1) <br>
+* [Query on processed logs-files simple interface](csps-query_beta 0.1) <br>
+* [Processing results 3D-visualization](csps-view_beta 0.1) <br>
 
 The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
 
-* [Audit of Elphel logs-file](csps-elphel-audit_beta 0.1) <br>
-* [Display of Elphel logs-files content](csps-elphel-cat_beta 0.1) <br>
-* [Decomposition of Elphel logs-files](csps-elphel-decompose_beta 0.1) <br>
-* [Extraction of segment of the Elphel logs-files](csps-elphel-extract_beta 0.1) <br>
-* [Recomposition of Elphel logs-files](csps-elphel-recompose_beta 0.1) <br>
-* [Validation of Elphel logs-files](csps-elphel-validate_beta 0.1) <br>
+* [Audit of logs-file](csps-elphel-audit_beta 0.1) <br>
+* [Display of logs-files content](csps-elphel-cat_beta 0.1) <br>
+* [Decomposition of logs-files](csps-elphel-decompose_beta 0.1) <br>
+* [Extraction of segment of the logs-files](csps-elphel-extract_beta 0.1) <br>
+* [Recomposition of logs-files](csps-elphel-recompose_beta 0.1) <br>
+* [Validation of logs-files](csps-elphel-validate_beta 0.1) <br>
 
 Those last features have been developed in order to provides tools to repairs the known hardware failure that can occur.
 
