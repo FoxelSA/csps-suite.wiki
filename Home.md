@@ -36,7 +36,7 @@ Documentation is build using doxygen :
 
 To clone the repository, use the command : 
 
-    $ git clone https://github.com/niam-foxel/csps-suite.git --recursive
+    $ git clone https://github.com/FoxelSA/csps-suite.git --recursive
     $ cd csps-suite
 
 To build the binaries using make, use the command : 
