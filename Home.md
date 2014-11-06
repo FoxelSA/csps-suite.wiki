@@ -22,6 +22,8 @@ The _csps-suite_ comes with the following dependencies :
 
 * __freeglut3-dev__
 
+and the provided sub-modules : 
+
 * __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcspstree/v0.1)> (provided as sub-module)
 
 * __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)> (provided as sub-module)
