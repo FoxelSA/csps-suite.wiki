@@ -8,6 +8,12 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 * [csps-process](csps-process_beta 0.1) <br>
 
+The following features are related to operation on processed camera logs-files through CSPS such as query on position and orientation and overall results 3D-visualization : 
+
+* [csps-frustum](csps-frustum_beta 0.1) <br>
+* [csps-query](csps-query_beta 0.1) <br>
+* [csps-view](csps-view_beta 0.1) <br>
+
 ## Development
 
 The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the state of the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
