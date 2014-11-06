@@ -8,7 +8,7 @@ The _csps-suite_ is currently in beta 0.1 (master). Documentation will be access
 
 ## Development
 
-The _csps-suite_ is currently in beta 0.1 (master). The master branch contains the state of the beta 0.1 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _csps-suite_ is currently in beta 0.1 (master). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
