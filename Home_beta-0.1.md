@@ -28,7 +28,7 @@ Those last features have been developed in order to provides tools to repairs th
 
 ## Development
 
-The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the state of the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
