@@ -6,22 +6,24 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ that allows process camera logs-files through CSPS process. The following page gives the documentation of this feature : 
 
-* [csps-process](csps-process_beta 0.1) <br>
+* [csps-process - CSPS processing front-end](csps-process_beta 0.1) <br>
 
 The following features are related to operation on processed camera logs-files through CSPS such as query on position and orientation and overall results 3D-visualization : 
 
-* [csps-frustum](csps-frustum_beta 0.1) <br>
-* [csps-query](csps-query_beta 0.1) <br>
-* [csps-view](csps-view_beta 0.1) <br>
+* [csps-frustum - Camera sensor frustum intersection detection](csps-frustum_beta 0.1) <br>
+* [csps-query - Query on CSPS-processed logs-files simple interface](csps-query_beta 0.1) <br>
+* [csps-view - CSPS processing results 3D-visualization](csps-view_beta 0.1) <br>
 
 The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
 
-* [csps-elphel-audit](csps-elphel-audit_beta 0.1) <br>
-* [csps-elphel-cat](csps-elphel-cat_beta 0.1) <br>
-* [csps-elphel-decompose](csps-elphel-decompose_beta 0.1) <br>
-* [csps-elphel-extract](csps-elphel-extract_beta 0.1) <br>
-* [csps-elphel-recompose](csps-elphel-recompose_beta 0.1) <br>
-* [csps-elphel-validate](csps-elphel-validate_beta 0.1) <br>
+* [csps-elphel-audit - Audit of logs-file](csps-elphel-audit_beta 0.1) <br>
+* [csps-elphel-cat - Display of logs-files content](csps-elphel-cat_beta 0.1) <br>
+* [csps-elphel-decompose - Decomposition of logs-files](csps-elphel-decompose_beta 0.1) <br>
+* [csps-elphel-extract - Extraction of segment of the logs-files](csps-elphel-extract_beta 0.1) <br>
+* [csps-elphel-recompose - Recomposition of logs-files](csps-elphel-recompose_beta 0.1) <br>
+* [csps-elphel-validate - Validation of logs-files](csps-elphel-validate_beta 0.1) <br>
+
+Those last features have been developed in order to provides tools to repairs the known hardware failure that can occur.
 
 ## Development
 
