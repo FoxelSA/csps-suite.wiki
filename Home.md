@@ -12,7 +12,7 @@ The _csps-suite_ is currently in beta 0.1 (master). The master branch contains t
 
 ## Dependencies
 
-The _csps-suite_ comes with the following dependencies : 
+The _csps-suite_ comes with the following package (Ubuntu/Debian) dependencies : 
 
 * __build-essential__
 
@@ -30,7 +30,7 @@ and the following provided sub-modules :
 
 * __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
-Documentation is build using doxygen.
+Documentation is built using doxygen.
 
 ## Compilation
 
