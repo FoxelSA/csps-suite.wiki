@@ -1,4 +1,4 @@
-## Overview - csps-suite 0.1 (v0.1)
+## Overview - csps-suite 0.1
 
 The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a serie of softwares used for camera logs-files preparation and validation according to manufacturers standards. It comes with a main software that is responsible of CSPS processing of the camera logs-files and also offers software for CSPS processing results visualization.
 
@@ -46,7 +46,7 @@ and the following provided sub-modules :
 
 * __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcspstree/v0.1)>
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
 * __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
