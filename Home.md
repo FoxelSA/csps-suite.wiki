@@ -24,9 +24,9 @@ The _csps-suite_ comes with the following package (Ubuntu/Debian) dependencies :
 
 and the following provided sub-modules : 
 
-* __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcspstree/v0.1)>
+* __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
 * __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
