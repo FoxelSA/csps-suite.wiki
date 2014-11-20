@@ -6,20 +6,20 @@ The _csps-elphel-extract_ software allows to extract sub-logs-file from a logs-f
 
 The _csps-elphel-extract_ software expect the following parameters : 
 
-    --logs/-l
+    --logs -l
 
     Elphel camera source logs-file.
 
-    --extracted/-e
+    --extracted -e
 
     File that recieves the extraction results.
 
-    --second-low/-a, --micro-low/-u
+    --second-low -a, --micro-low -u
 
     Unix timestamp and microsecond part of timestamp that define the low
     boundary of the desired sub-logs-file range.
 
-    --second-high/-b, --micro-high/-v
+    --second-high -b, --micro-high -v
 
     Unix timestamp and microsecond part of timestamp that define the high
     boundary of the desired sub-logs-file range.
