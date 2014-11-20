@@ -8,16 +8,16 @@ This software, because of its function, allows to detect bad formated logs-file 
 
 The _csps-elphel-decompose_ software expect the following parameters : 
 
-    --raw/-r
+    --raw -r
 
     Path to the directory that contains the logs-files to decompose.
 
-    --decomposed/-d
+    --decomposed -d
 
     Path to the directory that recieves the logs-files resulting from
     decomposition process.
 
-    --interval/-i
+    --interval -i
 
     Interval, in floating point seconds, between two IMU-events timestamp
     that trigger a decomposition.
