@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-omvg-frustum_ software expect two camera poses in order to determine if their frustum have an intersection in terms of polyhedrons. The parameters depend on the considered camera, this software considering camera calibration when available to obtain the most precise frustums.
+The _csps-omvg-frustum_ software expect an input file, that belong to OpenMVG input files, in which the list of images used for 3D reconstruction is provided. This software is designed to determine a priori image pairs, i.e. image that have a common scene, based on their frustums. It the engaged the camera calibration and positioning. The software provides the a priori pairs list in the format expected by OpenMVG.
 
 ## Usage
 
@@ -52,6 +52,8 @@ A typical call to the software is given by the following command :
                  -c AA:BB:CC:DD:EE:FF \
                  -g ls20031 -m mod-SGNQF -i adis16375 -k mod-IFETI \
                  -n 2.0 -f 50.0
+
+where the used camera has to be given for calibration data access and where the CSPS is used to determine camera position and orientation during images capture.
 
 ## Compilation
 
