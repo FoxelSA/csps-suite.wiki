@@ -1,10 +1,10 @@
 ## Overview
 
-The _csps-frustum_ software expect two camera poses in order to determine if their frustum have an intersection in terms of polyhedrons. The parameters depend on the considered camera, this software considering camera calibration when available to obtain the most precise frustums.
+The _csps-omvg-frustum_ software expect two camera poses in order to determine if their frustum have an intersection in terms of polyhedrons. The parameters depend on the considered camera, this software considering camera calibration when available to obtain the most precise frustums.
 
 ## Usage
 
-The _csps-frustum_ software expect the following parameters : 
+The _csps-omvg-frustum_ software expect the following parameters : 
 
     --path/-p
 
