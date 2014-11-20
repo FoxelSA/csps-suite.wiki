@@ -6,21 +6,21 @@ The _csps-query_ software is designed to offer a manual way of getting informati
 
 The _csps-query_ software expect the following parameters : 
 
-    --path/-p
+    --path -p
 
     Path to the CSPS-processed structure (directory).
 
-    --gps-tag/-g, --gps-mod/-m
+    --gps-tag -g, --gps-mod -m
 
     CSPS-tag of the GPS device and CSPS-module to consider for query on
     CSPS, respectively.
 
-    --imu-tag/-i, --imu-mod/-n
+    --imu-tag -i, --imu-mod -n
 
     CSPS-tag of the IMU device and CSPS-module to consider for query on
     CSPS, respectively.
 
-    --second/-s, --micro-second/-u
+    --second -s, --micro-second -u
 
     Unix timestamp and microsecond part used for query on position and
     orientation.
