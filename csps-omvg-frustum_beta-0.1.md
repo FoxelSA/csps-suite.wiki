@@ -55,7 +55,23 @@ A typical call to the software is given by the following command :
                  -g ls20031 -m mod-SGNQF -i adis16375 -k mod-IFETI \
                  -n 2.0 -f 50.0
 
-where the used camera has to be given for calibration data access and where the CSPS is used to determine camera position and orientation during images capture.
+where the used camera has to be given for calibration data access and where the CSPS is used to determine camera position and orientation during images capture. An example of input file is given by : 
+
+    1404376712_014657-00-RECT-SENSOR.tiff;2592;1936;...
+    1404376712_014657-01-RECT-SENSOR.tiff;2592;1936; ...
+    1404376712_014657-02-RECT-SENSOR.tiff;2592;1936; ...
+    1404376712_014657-03-RECT-SENSOR.tiff;2592;1936; ...
+    1404376712_014657-04-RECT-SENSOR.tiff;2592;1936; ...
+    ...
+
+An example of computed a priori image pairs is given by : 
+
+    0 7 9 12 13
+    1 8 11
+    2 33 35 41
+    ...
+
+Note that if the _(0,7)_ a priori pair as been exported as above, the _(7,0)_ pair is not exported.
 
 ## Compilation
 
