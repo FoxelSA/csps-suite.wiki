@@ -8,11 +8,11 @@ The _csps-elphel-cat_ software is also used, through argument specification, to 
 
 The _csps-elphel-cat_ software expect the following parameters : 
 
-    --logs/-l
+    --logs -l
 
     Elphel camera logs-file to consider.
 
-    --flag/-f
+    --flag -f
 
     The flag parameter is a string composed with the i, m and g
     letters. The string is read by the software and dumps IMU-events
