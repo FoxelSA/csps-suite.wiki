@@ -6,21 +6,21 @@ The _csps-view_ software is used to display CSPS-processed structure in three di
 
 The _csps-view_ software expect the following parameters : 
 
-    --path/-p
+    --path -p
 
     Path to the CSPS-processed structure (directory).
 
-    --cam-tag/-a, --cam-mod/-c
+    --cam-tag -a, --cam-mod -c
 
     CSPS-tag of the camera device and CSPS-module to consider for query on 
     CSPS, respectively.
 
-    --gps-tag/-s, --gps-mod/-g
+    --gps-tag -s, --gps-mod -g
 
     CSPS-tag of the GPS device and CSPS-module to consider for query on 
     CSPS, respectively.
 
-    --imu-tag/-m, --imu-mod/-i
+    --imu-tag -m, --imu-mod -i
 
     CSPS-tag of the IMU device and CSPS-module to consider for query on 
     CSPS, respectively.
