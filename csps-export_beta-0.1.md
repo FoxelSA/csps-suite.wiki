@@ -6,25 +6,25 @@ The _csps-export_ software is used to convert data from processed CSPS structure
 
 The _csps-export_ software expect the following parameters : 
 
-    --path/-p
+    --path -p
 
     Path to the CSPS-processed structure (directory).
 
-    --export/-e
+    --export -e
 
     Path to the exportation file.
 
-    --cam-tag/-c, --cam-mod, -m
+    --cam-tag -c, --cam-mod -m
 
     CSPS-tag of the camera device and CSPS-module to consider for query
     on CSPS, respectively.
 
-    --gps-tag/-g, --gps-mod/-n
+    --gps-tag -g, --gps-mod -n
 
     CSPS-tag of the GPS device and CSPS-module to consider for query on 
     CSPS, respectively.
 
-    --longitude/-l, --latitude/-t, --altitude/-a
+    --longitude -l, --latitude -t, --altitude -a
 
     Geoposition to use as default in case camera capture was made without
     GPS signal.
