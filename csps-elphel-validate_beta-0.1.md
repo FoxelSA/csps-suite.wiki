@@ -8,21 +8,21 @@ A supplementary operation on GPS-events is performed on validated logs-files. Th
 
 The _csps-elphel-audit_ software expect the following parameters : 
 
-    --recomposed/-r
+    --recomposed -r
 
     Directory that contains the logs-files considered as input. Typically,
     this input folder is the output folder of the csps-elphel-recompose
     output directory.
 
-    --validated/-v
+    --validated -v
 
     Directory that recieves the validated logs-files.
 
-    --minimum-size/-m
+    --minimum-size -m
 
     Minimum size, in bytes, above which logs-file are validated.
 
-    --interval/-i
+    --interval -i
 
     Maximum interval, in floating point seconds, between GPS-event
     and its nearest IMU-event above which GPS-event is decimated.
