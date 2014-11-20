@@ -4,33 +4,7 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 ## Presentation
 
-The _csps-suite_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1), scheduled on November 28, 2014.
-
-## Development
-
-The _csps-suite_ is currently in beta 0.1 (master). The master branch contains the state of the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
-
-## Dependencies
-
-The _csps-suite_ comes with the following package (Ubuntu/Debian) dependencies : 
-
-* __build-essential__
-
-* __mesa-common-dev__
-
-* __libglu1-mesa-dev__
-
-* __freeglut3-dev__
-
-and the following provided sub-modules : 
-
-* __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
-
-* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
-
-* __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
-
-Documentation is built using doxygen.
+The _csps-suite_ is currently in beta 0.1 (master). Documentation will be accessible with release 0.1 (v0.1), scheduled on November 28, 2014. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Compilation
 
