@@ -6,11 +6,11 @@ The _csps-process_ software is the front-end of the CSPS implemented in the [lib
 
 The _csps-process_ software expect the following parameters : 
 
-    --path/-p
+    --path -p
 
     Path to the CSPS-unprocessed structure (directory).
 
-    --topology/-t
+    --topology -t
 
     CSPS topology file to consider for processing.
 
