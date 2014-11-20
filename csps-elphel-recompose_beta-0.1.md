@@ -8,17 +8,17 @@ The recomposition is based on IMU-event timestamps analysis. If the last and fir
 
 The _csps-elphel-recompose_ software expect the following parameters : 
 
-    --decomposed/-d
+    --decomposed -d
 
     Path that contains the logs-files to consider for recomposition. Typically,
     this input folder is the output folder of the csps-elphel-decompose output
     directory.
 
-    --recomposed/-r
+    --recomposed -r
 
     Path to the directory that recieves the recomposed logs-files.
 
-    --interval/-i
+    --interval -i
 
     Maximum interval, in floating point seconds, that induce a recomposition.
 
