@@ -6,7 +6,7 @@ The _csps-elphel-audit_, specific to [Elphel](http://www3.elphel.com/) manufactu
 
 The _csps-elphel-audit_ software expect the following parameters : 
 
-    --path/-p
+    --path -p
 
     Path to the directory that contains the logs-files to audit.
 
