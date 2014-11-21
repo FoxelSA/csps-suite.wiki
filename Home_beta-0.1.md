@@ -32,7 +32,7 @@ The _csps-suite_ current release is 0.1 (v0.1). The master branch contains the s
 
 ## Dependencies
 
-The _csps-suite_ comes with the following package (Ubuntu/Debian) dependencies : 
+The _csps-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
 
 * __build-essential__
 
