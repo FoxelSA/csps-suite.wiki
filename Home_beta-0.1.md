@@ -42,7 +42,7 @@ The _csps-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencie
 
 * __freeglut3-dev__
 
-* __liblapack__
+* __liblapack-dev__
 
 and the following provided sub-modules : 
 
