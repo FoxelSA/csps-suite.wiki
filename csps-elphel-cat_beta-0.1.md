@@ -21,8 +21,7 @@ The _csps-elphel-cat_ software expect the following parameters :
     unknown events with letter o.
 
     The letter b can also be given to specify the software to dump,
-    in ASCII hexadecimal form, the content of each event record
-    buffer.
+    in ASCII hexadecimal form, the content of each event record buffer.
 
     --marker (execution swicth)
 
