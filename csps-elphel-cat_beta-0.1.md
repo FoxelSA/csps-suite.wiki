@@ -31,7 +31,7 @@ The _csps-elphel-cat_ software expect the following parameters :
 
 ## Demonstration
 
-Considering a logs-file coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the results of the _csps-elphel-cat_ software using "m" as _flag_ parameter is given by : 
+Considering a logs-file coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the results of the _csps-elphel-cat_ software using _m_ as _flag_ parameter is given by : 
 
     ...
     MAS : 1400686463.155659 : 1400686463.155638
