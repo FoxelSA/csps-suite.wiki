@@ -8,7 +8,6 @@ This page gives access to development history. It gives the added features docum
 * [csps-elphel-audit](csps-elphel-audit_beta 0.1)
 * [csps-elphel-cat](csps-elphel-cat_beta 0.1)
 * [csps-elphel-decompose](csps-elphel-decompose_beta 0.1)
-* [csps-elphel-extract](csps-elphel-extract_beta 0.1)
 * [csps-elphel-recompose](csps-elphel-recompose_beta 0.1)
 * [csps-elphel-validate](csps-elphel-validate_beta 0.1)
 * [csps-export](csps-export_beta 0.1)
