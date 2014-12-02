@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features docum
 
 * [csps-omvg-frustum](csps-omvg-frustum_beta 0.1)
 
-**Beta 0.1 - Release 0.1 (v0.1) (November 28, 2014)**
+**Beta 0.1 - Release 0.1 (v0.1) (January 9, 2015)**
 
 * [Home page of release 0.1 (v0.1)](Home_beta 0.1)
 * [csps-elphel-audit](csps-elphel-audit_beta 0.1)
