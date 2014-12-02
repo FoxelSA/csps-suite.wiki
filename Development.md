@@ -14,5 +14,4 @@ This page gives access to development history. It gives the added features docum
 * [csps-elphel-validate](csps-elphel-validate_beta 0.1)
 * [csps-export](csps-export_beta 0.1)
 * [csps-process](csps-process_beta 0.1)
-* [csps-query](csps-query_beta 0.1)
 * [csps-view](csps-view_beta 0.1)
