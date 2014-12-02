@@ -17,7 +17,12 @@ The _csps-elphel-cat_ software expect the following parameters :
     The flag parameter is a string composed with the i, m and g
     letters. The string is read by the software and dumps IMU-events
     only if the flag string contains an i. The same rule apply for
-    camera (master) events and letter m and GPS events with letter g.
+    camera (master) events and letter m, GPS events with letter g and
+    unknown events with letter o.
+
+    The letter b can also be given to specify the software to dump,
+    in ASCII hexadecimal form, the content of each event record
+    buffer.
 
     --marker (execution swicth)
 
