@@ -62,17 +62,23 @@ To clone the repository, use the command :
     $ cd csps-suite
     $ git checkout v0.1
 
-To build the binaries using make, use the command : 
+To build sub-modules and binaries with make, use the command : 
 
-    $ make clean && make
+    $ make
+
+To rebuild the binaries without rebuilding sub-modules : 
+
+    $ make clean && make build
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules
+
+To generate the documentation, use the command : 
+
+    $ make clean-documentation && make documentation
 
 To install or uninstall the binaries on the local computer, use the command : 
 
     # make install
     # make uninstall
-
-To generate the documentation, use the command : 
-
-    $ make documentation
-
-When documentation is generated, the previous one is preliminary removed.
