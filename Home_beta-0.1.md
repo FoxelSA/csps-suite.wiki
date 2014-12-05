@@ -78,7 +78,7 @@ To generate the documentation, use the command :
 
     $ make clean-documentation && make documentation
 
-To install or uninstall the binaries on the local computer, use the command : 
+To install or uninstall the binaries on the local computer, use the commands : 
 
     # make install
     # make uninstall
