@@ -51,7 +51,7 @@ The binary is placed in the local bin directory and is not copied in the csps-su
 
     $ make clean-documentation && make documentation
 
-To install or uninstall the binaries on the local computer, use the command :
+To install or uninstall the binaries on the local computer, use the commands :
 
     # make install
     # make uninstall
