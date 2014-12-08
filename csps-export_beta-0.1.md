@@ -4,7 +4,7 @@ The _csps-export_ software is used to convert data from processed CSPS structure
 
 ## Usage
 
-The _csps-export_ software expect the following parameters : 
+The _csps-export_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
 
     --path -p
 
@@ -13,6 +13,8 @@ The _csps-export_ software expect the following parameters :
     --export -e
 
     Path to the exportation file.
+
+The CSPS tags specification are performed through the following arguments and parameters : 
 
     --cam-tag -c, --cam-mod -m
 
@@ -24,6 +26,8 @@ The _csps-export_ software expect the following parameters :
     CSPS-tag of the GPS device and CSPS-module to consider for query on 
     CSPS, respectively.
 
+Finally, the manual positionning specification can be done using the following arguments and parameters : 
+
     --longitude -l, --latitude -t, --altitude -a
 
     Geoposition to use as default in case camera capture was made without
@@ -34,31 +38,32 @@ The _csps-export_ software expect the following parameters :
 Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained : 
 
     {
-      "gps":true,
-      "preview":"null",
-      "split":false,
-      "pose":[
-      {
-        "guess":true,
-        "status":"unknown",
-        "folder": null, 
-        "lng":6.12739333,
-        "lat":46.18733167,
-        "alt":386.20000000,
-        "sec":1400683814,
-        "usc":523612 
-      },
-      {
-        "guess":false,
-        "status":"unknown",
-        "folder": null, 
-        "lng":6.12739333,
-        "lat":46.18733167,
-        "alt":386.20000000,
-        "sec":1400683815,
-        "usc":23612 
-      },
-      ]
+    "gps":true,
+    "split":false,
+    "preview":null,
+    "pose":[
+    {
+    "guess":true,
+    "status":"unknown",
+    "folder":null,
+    "lng":6.13906021,
+    "lat":46.22288635,
+    "alt":401.19440185,
+    "sec":1393342299,
+    "usc":565618 
+    },
+    ...
+    {
+    "guess":false,
+    "status":"unknown",
+    "folder":null,
+    "lng":6.13210910,
+    "lat":46.22561099,
+    "alt":423.40014677,
+    "sec":1393342763,
+    "usc":242277 
+    }
+    ]
     }
 
 The _guess_ flag appearing in each camera record object is there to signify that GPS position is extrapolated on nearest one in case CSPS was unable to build a spline (this occurs only when GPS signal loss is on logs boundaries).
