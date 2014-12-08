@@ -6,28 +6,35 @@ The _csps-elphel-cat_ software is also used, through argument specification, to 
 
 ## Usage
 
-The _csps-elphel-cat_ software expect the following parameters : 
+The _csps-elphel-cat_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+
+    --marker -m (execution swicth)
+
+    If this argument is detected in the arguments list, the software
+    dumps only the first detected camera trigger unix timestamp. For
+    this execution mode, the flag argument is ignored.
+
+The expected stream arguments and parameters are : 
 
     --logs -l
 
     Elphel camera logs-file to consider.
 
+The display arguments and parameters are : 
+
     --flag -f
 
-    The flag parameter is a string composed with the i, m and g
-    letters. The string is read by the software and dumps IMU-events
-    only if the flag string contains an i. The same rule apply for
-    camera (master) events and letter m, GPS events with letter g and
-    unknown events with letter o.
+    The flag parameter is a string composed with the i, m, g, o and b
+    letters. 
 
-    The letter b can also be given to specify the software to dump,
-    in ASCII hexadecimal form, the content of each event record buffer.
+    If letter i appears in the string, the IMU events are displayed. The
+    same occurs for master and GPS events with letters m and g, respectively.
+    If b letter is given, the log-file records are entirely dumped in ASCII
+    hexadecimal format. Otherwise, the software displays human readable
+    information about events.
 
-    --marker (execution swicth)
-
-    If this argument is detected in the arguments list, the software
-    dumps only the first detected camera trigger (master) event master
-    timestamp.
+    If letter o is provided, the software display also unexpeted events that
+    can occurs when hardware is subject to temporary failure.
 
 ## Demonstration
 
