@@ -1,20 +1,20 @@
 ## Overview
 
-The _csps-elphel-validate_ software is used to validate logs-file coming from [Elphel](http://www3.elphel.com/) camera devices. The validation is based on logs-file size, assuming the decomposition and recomposition process gives the logs-files considered as input.
+The _csps-elphel-validate_ software is used to validate logs-file coming from [Elphel](http://www3.elphel.com/) camera devices. The validation is based on logs-file size, assuming that logs-files under a given amount of bytes should contain invalid data.
 
 ## Usage
 
-The _csps-elphel-audit_ software expect the following parameters : 
+The _csps-elphel-audit_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
 
-    --recomposed -r
+    --source -s
 
-    Directory that contains the logs-files considered as input. Typically,
-    this input folder is the output folder of the csps-elphel-recompose
-    output directory.
+    Directory that contains the logs-files considered as input.
 
-    --validated -v
+    --destination -d
 
     Directory that recieves the validated logs-files.
+
+The minimum tolerated size can be set using the following arguments and parameters : 
 
     --minimum-size -m
 
