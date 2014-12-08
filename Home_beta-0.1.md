@@ -15,8 +15,8 @@ The following features exploits the CSPS-processed logs-files in differents cont
 
 Due to inevitable hardware malfunction, the _csps-suite_ provides logs-files pre-processing software to solve every known failure cases that are : 
 
-# The same timestamp is repeated for a block of _20_ events
-## That induce the necessity to rebuild correctly the timestamp
+ * The same timestamp is repeated for a block of _20_ events
+ ** That induce the necessity to rebuild correctly the timestamp
 # The same timestamp is repeated while GPS signal is lost
 ## The empty sentence can have a large delay on their timestamp
 ## That also induce reconstruction of timestamps and GPS-event removal
