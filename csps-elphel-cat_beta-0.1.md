@@ -41,11 +41,10 @@ The display arguments and parameters are :
 Considering a logs-file coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the results of the _csps-elphel-cat_ software using _m_ as _flag_ parameter is given by : 
 
     ...
-    MAS : 1400686463.155659 : 1400686463.155638
-    MAS : 1400686463.655659 : 1400686463.655638
-    MAS : 1400686464.155659 : 1400686464.155638
-    MAS : 1400686464.655659 : 1400686464.655638
-    MAS : 1400686465.155659 : 1400686465.155638
+    MAS 1400683822.023634 1400683822.023612
+    MAS 1400683822.523634 1400683822.523612
+    MAS 1400683823.023634 1400683823.023612
+    MAS 1400683823.523634 1400683823.523612
     ...
 
 where the two timestamps are the event-logger timestamp and the master timestamp (camera trigger), respectively. If the software is called using _img_ as _flag_ parameter, the result is : 
