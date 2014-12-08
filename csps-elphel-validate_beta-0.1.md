@@ -2,6 +2,8 @@
 
 The _csps-elphel-validate_ software is used to validate logs-file coming from [Elphel](http://www3.elphel.com/) camera devices. The validation is based on logs-file size, assuming that logs-files under a given amount of bytes should contain invalid data.
 
+This assumption as the following origin : invalid data are carried by records with anomalous timestamps that trigger the splitting condition inducing very small segments that contains the hardware failure. The condition on size allows to get rid of them after splitting process.
+
 ## Usage
 
 The _csps-elphel-audit_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
@@ -33,7 +35,6 @@ The following terminal output of the software considering logs-files coming from
         Exported in log-container.log-00002
     Validating : log-container.log-00016
         Exported in log-container.log-00003
-
     ...
 
 The second considered logs-file is the only one that was rejected by the validation process. All the other logs-files on this example passed the validation condition.
