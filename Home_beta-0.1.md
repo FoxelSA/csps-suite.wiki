@@ -6,7 +6,7 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ that allows process camera logs-files through CSPS library. The following page gives the documentation of this feature : 
 
-* [csps-process](csps-process_beta 0.1) <br>
+* [csps-process - CSPS processing front-end](csps-process_beta 0.1) <br>
 
 The following features exploits the CSPS-processed logs-files in differents context. The processed data are mainly engaged in raw data representation and management and 3D reconstruction data pre-processing. 
 
