@@ -13,15 +13,7 @@ The following features exploits the CSPS-processed logs-files in differents cont
 * [csps-view - result visualization](csps-view_beta 0.1) <br>
 * [csps-export - case-specific processed data exportation](csps-export_beta 0.1) <br>
 
-Due to inevitable hardware malfunction, the _csps-suite_ provides logs-files pre-processing software to solve every known failure cases that are : 
-
-* The same timestamp is repeated for a block of _20_ events
-* The same timestamp is repeated while GPS signal is lost
-* Some event-logger event are filled with random data
-* Some blocks of events are successuvely written two or three times in some cases
-* In some cases, segment of logs are mixed together
-
-For all this issue, a strategy of logs-files pre-processing have been established through the following series of software. Each page gives access to the documentation of each element of the suite : 
+Due to inevitable hardware malfunction, the _csps-suite_ provides logs-files pre-processing softwares to solve every known issue. A strategy of logs-files pre-processing have been established through the following series of software that are documented on their respective page : 
 
 * [csps-elphel-audit - logs-file audit](csps-elphel-audit_beta 0.1)
 * [csps-elphel-cat - logs-file display](csps-elphel-cat_beta 0.1)
