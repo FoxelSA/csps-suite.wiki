@@ -26,7 +26,7 @@ The CSPS tags specification are performed through the following arguments and pa
     CSPS-tag of the GPS device and CSPS-module to consider for query on 
     CSPS, respectively.
 
-Finally, the manual positionning specification can be done using the following arguments and parameters : 
+Finally, the manual positioning specification can be done using the following arguments and parameters : 
 
     --longitude -l, --latitude -t, --altitude -a
 
@@ -66,7 +66,7 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ]
     }
 
-The _guess_ flag appearing in each camera record object is there to signify that GPS position is extrapolated on nearest one in case CSPS was unable to build a spline (this occurs only when GPS signal loss is on logs boundaries).
+The differents fields, including earth positioning, are related to FOXEL specific data storage and processing architecture.
 
 ## Compilation
 
