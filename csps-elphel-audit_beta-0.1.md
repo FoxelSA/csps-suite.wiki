@@ -4,7 +4,7 @@ The _csps-elphel-audit_, specific to [Elphel](http://www3.elphel.com/) manufactu
 
 ## Usage
 
-The _csps-elphel-audit_ software expect the following parameters : 
+The _csps-elphel-audit_ software expect the following arguments and parameters : 
 
     --path -p
 
