@@ -25,17 +25,18 @@ The minimum tolerated size can be set using the following arguments and paramete
 The following terminal output of the software considering logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device illustrates the validation process : 
 
     ...
-    Validating   : log-recomposition.log-00016
-      Exportation    : log-validated.log-00003
-    Validating   : log-recomposition.log-00007
-      Exportation    : log-validated.log-00004
-    Validating   : log-recomposition.log-00008
-      Exportation    : log-validated.log-00005
-    Invalidating : log-recomposition.log-00003
-      Exportation    : Not exported
+    Validating : log-container.log-00019
+        Exported in log-container.log-00001
+    Validating : log-container.log-00004
+        Not exported
+    Validating : log-container.log-00002
+        Exported in log-container.log-00002
+    Validating : log-container.log-00016
+        Exported in log-container.log-00003
+
     ...
 
-The _log-recomposition.log-00016_ input logs-file is validated and is exported in the _log-validated.log-00003_ logs-file. The two next input logs-files are also validated when the last one is invalidated, and so, not exported.
+The second considered logs-file is the only one that was rejected by the validation process. All the other logs-files on this example passed the validation condition.
 
 ## Compilation
 
