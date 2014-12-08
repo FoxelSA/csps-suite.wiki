@@ -2,7 +2,9 @@
 
 The _csps-elphel-gps_ software is designed for logs-file GPS-events decimation based on deep verification of events consistency. Moreover, it also performs a reconstruction of the timestamp of GPS-events due to the choices of [Elphel](http://www3.elphel.com) manufacturer.
 
+The decimation of GPS-events is based on NMEA sentence block consistency. It assumes that for each GPS measure, a GGA, a GSA, a RMC and a VTG sentence have to be provided once. The GGA sentence are taken as reference meaning that only one GSA, one RMC and one VTG has to appear between two GGA sentence. The block is otherwise discarded.
 
+The timestamp reconstruction considers the RMC GPS-event timestamp as reference. Depending on camera event-logger mode, it rebuilds GPS-event timestamp up to five block away from the last reference. Otherwise, the sentence block are decimated.
 
 ## Usage
 
@@ -18,7 +20,24 @@ The _csps-elphel-gps_ software expect the following stream arguments and paramet
 
 ## Demonstration
 
-[eyesis4pi](http://www3.elphel.com/eyesis-4pi)
+The following software output illustrates the decimation process using logs-files provided by an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+
+    Decimating : log-container.log-00004
+        0 GPS-event(s) lost
+    Decimating : log-container.log-00002
+        4 GPS-event(s) lost
+    Decimating : log-container.log-00006
+        0 GPS-event(s) lost
+    Decimating : log-container.log-00003
+        3 GPS-event(s) lost
+    Decimating : log-container.log-00007
+        16 GPS-event(s) lost
+    Decimating : log-container.log-00005
+        16 GPS-event(s) lost
+    Decimating : log-container.log-00001
+        13 GPS-event(s) lost
+
+Most of the time, some GPS-event are discarded mainly due to the fact that at start and at end of the camera capture, the sentence block are not complete. The decimation count can be much more higher in case of tunnels, where GPS signal is lost over a period of time.
 
 ## Compilation
 
