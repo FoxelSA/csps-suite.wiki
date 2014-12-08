@@ -50,13 +50,12 @@ Considering a logs-file coming from an [eyesis4pi](http://www3.elphel.com/eyesis
 where the two timestamps are the event-logger timestamp and the master timestamp (camera trigger), respectively. If the software is called using _img_ as _flag_ parameter, the result is : 
 
     ...
-    IMU : 1400686482.154467
-    IMU : 1400686482.154874
-    GPS : 1400686481.719201 : NMEA,RMC,142115.400,A,4611.2430, ...
-    IMU : 1400686482.155280
-    MAS : 1400686482.155659 : 1400686482.155638
-    IMU : 1400686482.155687
-    IMU : 1400686482.156093
+    IMU 1400684086.023077
+    GPS 1400684085.980853 GPRMC,134119.000,A,4611.2121,N,00607.6603,E,11.30,353.02,210514,,,
+    IMU 1400684086.023483
+    MAS 1400684086.023634 1400684086.023612
+    IMU 1400684086.023889
+    IMU 1400684086.024296
     ...
 
 where the GPS-events are displayed with event-logger timestamp and NMEA sentence, when IMU-events are dumps with event-logger timestamp only.
