@@ -61,7 +61,7 @@ The following output of the software was obtained considering logs-files from an
         log-container.log-00008 - 16384 event(s) lost
         log-container.log-00002 - 16384 event(s) lost
 
-The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example exhibit hardware rewriting problem that is solved using this software.
+The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example shows the hardware rewriting problem that is solved using this software.
 
 ## Compilation
 
