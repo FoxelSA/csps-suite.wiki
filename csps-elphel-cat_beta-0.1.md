@@ -29,7 +29,7 @@ The display arguments and parameters are :
 
     If letter i appears in the string, the IMU events are displayed. The
     same occurs for master and GPS events with letters m and g, respectively.
-    If b letter is given, the log-file records are entirely dumped in ASCII
+    If b letter is given, the logs-file records are entirely dumped in ASCII
     hexadecimal format. Otherwise, the software displays human readable
     information about events.
 
