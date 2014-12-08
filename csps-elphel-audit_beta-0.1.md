@@ -14,22 +14,26 @@ The _csps-elphel-audit_ software expect the following arguments and parameters :
 
 Considering a logs-file coming form an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the audit process dumps the following information : 
 
-    Auditing : log-validated.log-00001
-      Start       : 2014-05-21T15:34:23+00:00
-      Stop        : 2014-05-21T15:38:24+00:00
-      Bytes       : 38375424
-      CGC-64      : 0
-      Records     : 599616
-      Range (MAS) : 1400686463.155659 - 1400686704.155659
-      Span  (MAS) : 0000000241.000000
-      Steps (MAS) : 0000000000.500000 - 0000000000.500000
-      Synch (MAS) : 1400686463.155638 - 0000000000.000021
-      Range (IMU) : 1400686462.825026 - 1400686704.311818
-      Span  (IMU) : 0000000241.486792
-      Steps (IMU) : 0000000000.000403 - 0000000000.000409
-      Range (GPS) : 1400686462.719448 - 1400686703.716327
-      Span  (GPS) : 0000000240.996879
-      Steps (GPS) : 0000000000.000000 - 0000000000.999988
+    Auditing file run4.2.log-00001
+        General information summary
+            UTC-begin       : 2014-05-21T15:17:23+00:00
+            UTC-end         : 2014-05-21T15:21:26+00:00
+            Size of file    : 38756352 Bytes
+            CGC-64          : 0
+            Records count   : 605568 records
+        Master events summary
+            Range : 1400685443.181311 - 1400685686.681311
+            Span  : 0000000243.500000
+            Steps : 0000000000.500000 - 0000000000.500000
+            Synch : 1400685443.181289 - 0000000000.000022
+        IMU events summary
+            Range : 1400685443.112938 - 1400685686.997733
+            Span  : 0000000243.884795
+            Steps : 0000000000.000403 - 0000000000.000410
+        GPS events summary
+            Range : 1400685442.237720 - 1400685686.234573
+            Span  : 0000000243.996853
+            Steps : 0000000000.000000 - 0000000000.999988
 
 The first information gives the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The _Records_ field gives the number of complete event-records contained in the file.
 
