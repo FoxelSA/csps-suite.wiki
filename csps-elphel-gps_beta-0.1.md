@@ -1,6 +1,8 @@
 ## Overview
 
-The _csps-elphel-gps_ software
+The _csps-elphel-gps_ software is designed for logs-file GPS-events decimation based on deep verification of events consistency. Moreover, it also performs a reconstruction of the timestamp of GPS-events due to the choices of [Elphel](http://www3.elphel.com) manufacturer.
+
+
 
 ## Usage
 
@@ -8,11 +10,11 @@ The _csps-elphel-gps_ software expect the following stream arguments and paramet
 
     --source -s
 
-    Path to the directory that contains the logs-files to merge.
+    Path to the directory that contains the logs-files to decimate.
 
     --destination -d
 
-    Path to the directory that recieves the merged logs-files.
+    Path to the directory that recieves the decimated logs-files.
 
 ## Demonstration
 
