@@ -14,7 +14,7 @@ The _csps-elphel-audit_ software expect the following arguments and parameters :
 
 Considering a logs-file coming form an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the audit process dumps the following information : 
 
-    Auditing file run4.2.log-00001
+    Auditing file capture_example.log-00001
         General information summary
             UTC-begin       : 2014-05-21T15:17:23+00:00
             UTC-end         : 2014-05-21T15:21:26+00:00
