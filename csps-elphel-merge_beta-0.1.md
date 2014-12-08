@@ -18,6 +18,50 @@ The _csps-elphel-merge_ software expect the following stream arguments and param
 
 ## Demonstration
 
+The following output of the software was obtained considering logs-files from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
+
+    Stacking for merge :
+        log-container.log-00013
+        log-container.log-00019
+        log-container.log-00004
+        log-container.log-00002
+        log-container.log-00016
+        log-container.log-00015
+        log-container.log-00010
+        log-container.log-00018
+        log-container.log-00006
+        log-container.log-00003
+        log-container.log-00007
+        log-container.log-00005
+        log-container.log-00009
+        log-container.log-00017
+        log-container.log-00014
+        log-container.log-00008
+        log-container.log-00001
+        log-container.log-00011
+        log-container.log-00012
+    Merge : log-container.log-00001
+        log-container.log-00017 - 0 event(s) lost
+        log-container.log-00004 - 16384 event(s) lost
+        log-container.log-00010 - 16384 event(s) lost
+        log-container.log-00003 - 16384 event(s) lost
+        log-container.log-00012 - 16384 event(s) lost
+        log-container.log-00009 - 16384 event(s) lost
+        log-container.log-00011 - 16384 event(s) lost
+        log-container.log-00016 - 16384 event(s) lost
+        log-container.log-00013 - 16384 event(s) lost
+        log-container.log-00007 - 16384 event(s) lost
+        log-container.log-00018 - 16384 event(s) lost
+        log-container.log-00019 - 16384 event(s) lost
+        log-container.log-00015 - 4466 event(s) lost
+        log-container.log-00001 - 11918 event(s) lost
+        log-container.log-00006 - 16384 event(s) lost
+        log-container.log-00005 - 16384 event(s) lost
+        log-container.log-00014 - 16384 event(s) lost
+        log-container.log-00008 - 16384 event(s) lost
+        log-container.log-00002 - 16384 event(s) lost
+
+The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example exhibit hardware rewriting problem that is solved using this software.
 
 ## Compilation
 
