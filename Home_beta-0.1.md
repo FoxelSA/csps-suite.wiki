@@ -13,6 +13,20 @@ The following features exploits the CSPS-processed logs-files in differents cont
 * [csps-view - result visualization](csps-view_beta 0.1) <br>
 * [csps-export - case-specific processed data exportation](csps-export_beta 0.1) <br>
 
+Due to inevitable hardware malfunction, the _csps-suite_ provides logs-files pre-processing software to solve every known failure cases that are : 
+
+# The same timestamp is repeated for a block of _20_ events
+## That induce the necessity to rebuild correctly the timestamp
+# The same timestamp is repeated while GPS signal is lost
+## The empty sentence can have a large delay on their timestamp
+## That also induce reconstruction of timestamps and GPS-event removal
+# Some event-logger event are filled with random data
+## Those cases have to be removed from the logs-files
+# Some blocks of events are successuvely written two or three times in some cases
+## The repeated block have to be removed
+# In some cases, record that have been capture at different times, event if the camera was switch off, can be appended in the same logs-file.
+## The logs-files have to be segmented and re-appended
+
 The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
 
 * [Audit of logs-file](csps-elphel-audit_beta 0.1) <br>
