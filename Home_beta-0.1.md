@@ -8,10 +8,10 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 * [csps-process](csps-process_beta 0.1) <br>
 
-The following features are related to operation on processed camera logs-files through CSPS such as query on position and orientation and overall results 3D-visualization : 
+The following features exploits the CSPS-processed logs-files in differents context. The processed data are mainly engaged in raw data representation and management and 3D reconstruction data pre-processing. 
 
-* [Processing results 3D-visualization](csps-view_beta 0.1) <br>
-* [Processed results information extraction](csps-export_beta 0.1) <br>
+* [csps-view - result visualization](csps-view_beta 0.1) <br>
+* [csps-export - case-specific processed data exportation](csps-export_beta 0.1) <br>
 
 The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
 
