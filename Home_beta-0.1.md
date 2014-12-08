@@ -10,8 +10,6 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 The following features are related to operation on processed camera logs-files through CSPS such as query on position and orientation and overall results 3D-visualization : 
 
-* [OpenMVG a priori image pair computation](csps-omvg-frustum_beta 0.1) <br>
-* [Query on processed logs-files simple interface](csps-query_beta 0.1) <br>
 * [Processing results 3D-visualization](csps-view_beta 0.1) <br>
 * [Processed results information extraction](csps-export_beta 0.1) <br>
 
