@@ -35,7 +35,7 @@ Considering a logs-file coming form an [eyesis4pi](http://www3.elphel.com/eyesis
             Span  : 0000000243.996853
             Steps : 0000000000.000000 - 0000000000.999988
 
-Considering the first information block, the first informations give the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
+Considering the general information block, the first informations give the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
 
 The next three information blocks are related to the three different logged events. The fields give initial and final timestamps, the time range and the minimum and maximum time interval between events of the same type, for all event types. In the master information block, the _Synch_ field gives the initial master timestamp found in the logs-file and the time difference with the respective event-logger timestamp.
 
