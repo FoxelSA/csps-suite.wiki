@@ -40,7 +40,7 @@ The following output of the software was obtained considering logs-files from an
         log-container.log-00001
         log-container.log-00011
         log-container.log-00012
-    Merge : log-container.log-00001
+    Merging : log-container.log-00001
         log-container.log-00017 - 0 event(s) lost
         log-container.log-00004 - 16384 event(s) lost
         log-container.log-00010 - 16384 event(s) lost
