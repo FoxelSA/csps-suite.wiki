@@ -21,16 +21,16 @@ Due to inevitable hardware malfunction, the _csps-suite_ provides logs-files pre
 * Some blocks of events are successuvely written two or three times in some cases
 * In some cases, segment of logs are mixed together
 
-The following features are all [Elphel](http://www3.elphel.com/) devices related. They offer audit and cleaning procedures of the camera logs-files in order to remove hardware failures. The following pages give access the feature-related documentation : 
+For all this issue, a strategy of logs-files pre-processing have been established through the following series of software. Each page gives access to the documentation of each element of the suite : 
 
-* [Audit of logs-file](csps-elphel-audit_beta 0.1) <br>
-* [Display of logs-files content](csps-elphel-cat_beta 0.1) <br>
-* [Decomposition of logs-files](csps-elphel-decompose_beta 0.1) <br>
-* [Extraction of segment of the logs-files](csps-elphel-extract_beta 0.1) <br>
-* [Recomposition of logs-files](csps-elphel-recompose_beta 0.1) <br>
-* [Validation of logs-files](csps-elphel-validate_beta 0.1) <br>
+* [csps-elphel-audit - logs-file audit](csps-elphel-audit_beta 0.1)
+* [csps-elphel-cat - logs-file display](csps-elphel-cat_beta 0.1)
+* [csps-elphel-decompose - logs-file decomposer](csps-elphel-decompose_beta 0.1)
+* [csps-elphel-validate - logs-file validator](csps-elphel-validate_beta 0.1)
+* [csps-elphel-merge - logs-file merger](csps-elphel-merge_beta 0.1)
+* [csps-elphel-gps - logs-file GPS decimation](csps-elphel-gps_beta 0.1)
 
-Those last features have been developed in order to provides tools to repairs the known hardware failure that can occur.
+Each of those tools can be used separately to realize specific task or to establish a different pre-processing strategy.
 
 ## Development
 
