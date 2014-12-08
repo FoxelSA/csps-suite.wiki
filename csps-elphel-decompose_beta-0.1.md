@@ -49,10 +49,12 @@ Considering logs-files coming from and [eyesis4pi](http://www3.elphel.com/eyesis
         log-container.log-00017 - 0 event loss(es)
         log-container.log-00018 - 0 event loss(es)
         log-container.log-00019 - 0 event loss(es)
+    Decomposing : log-source.log-00003
+        log-container.log-00020
 
-It means that the _eyesis4pi.log-00001_, _eyesis4pi.log-00002_ and _eyesis4pi.log-00004_ are not decomposed through this process. Nevertheless, a copy of each file is dumped in the output directory using the displayed name.
+On this example, the first source logs-file is splitted in _12_ segments due to IMU-events interval that trigger the splitting condition. The second source logs-file is splitted in _7_ segments when the last one remains the same in the output directory as if a copy was performed.
 
-For the _eyesis4pi.log-00003_ logs-file, a decomposition occurs and two files are created in the output directory and named as indicated in the illustrated software output. The _Pure_ indicates that the split occurs between two successive IMU-events, in other words, wihtout loss of events of another type.
+Because splitting condition is based on IMU-events, it is possible that an other event, like GPS or master, occurs just between the two IMU-events that define a split. In this case, the event is simply discarded. This is indicated by the event loss counter on the software output.
 
 ## Compilation
 
