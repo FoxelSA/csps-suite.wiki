@@ -48,7 +48,7 @@ and the following provided sub-modules :
 
 * __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
 
-* __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
+* __libfastcal alpha__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
 Documentation is built using doxygen.
 
