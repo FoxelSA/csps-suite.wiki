@@ -22,7 +22,7 @@ Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files pr
 * [csps-elphel-merge - logs-file merger](csps-elphel-merge_beta 0.1)
 * [csps-elphel-gps - logs-file GPS decimation](csps-elphel-gps_beta 0.1)
 
-Each of those tools can be used separately to realize specific task or to establish a different pre-processing strategy.
+Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
 ## Development
 
