@@ -32,7 +32,7 @@ The CSPS tags are specified using the following arguments and parameters :
 Using this software on a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva city, the following three dimensional view is obtained : 
 
 <p align="center">
-<img src="https://github.com/niam-foxel/csps-suite/blob/master/doc/release-v0_1/csps-view-example.png?raw=true" width="512"> 
+<img src="https://github.com/niam-foxel/csps-suite/blob/master/doc/image/release-v0_1/csps-view-example.png?raw=true" width="512"> 
 </p>
 
 The _red_, _green_ and _blue_ axis of the main frame represents respectively earth longitude, latitude and altitude. Its origin is shifted near the camera track.
