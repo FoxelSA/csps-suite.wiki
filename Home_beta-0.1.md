@@ -44,9 +44,9 @@ The _csps-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencie
 
 and the following provided sub-modules : 
 
-* __libcsps beta 0.2 (master)__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
+* __libcsps beta 0.2__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
 
-* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
 
 * __libfastcal alpha (master)__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
@@ -62,15 +62,15 @@ To clone the repository, use the command :
 
 To build sub-modules and binaries with make, use the command : 
 
-    $ make
+    $ make clean-all && make [OPENMP=false]
 
 To rebuild the binaries without rebuilding sub-modules : 
 
-    $ make clean && make build
+    $ make clean && make build [OPENMP=false]
 
 To rebuild sub-modules only, use the command : 
 
-    $ make clean-modules && make modules
+    $ make clean-modules && make modules [OPENMP=false]
 
 To generate the documentation, use the command : 
 
