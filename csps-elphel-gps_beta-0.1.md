@@ -20,7 +20,7 @@ The _csps-elphel-gps_ software expect the following stream arguments and paramet
 
 ## Demonstration
 
-The following software output illustrates the decimation process using logs-files provided by an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+The following software output illustrates the decimation process using logs-files provided by an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
     Decimating : log-container.log-00004
         0 GPS-event(s) lost
