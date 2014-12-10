@@ -60,7 +60,7 @@ Because splitting condition is based on IMU-events, it is possible that an other
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
 
-    $ make clean && make
+    $ make clean && make build [OPENMP=false]
 
 The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
 
