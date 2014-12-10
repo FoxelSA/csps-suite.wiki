@@ -2,7 +2,7 @@
 
 The _csps-elphel-merge_ software merges the logs-files provided in the source directory. The merge is performed chronologically on the base of IMU-events timestamp from oldest to most recent, taking the first IMU-events found in each source logs-file as reference.
 
-This software is designed to provide a solution to hardware mutiple writing of the same block of records. It means that during appending of logs-files, a verification based on IMU-events is performed to write each records only once even it appears multiple times in source logs-files.
+This software is designed to provide a solution to hardware mutiple writing of the same block of records. It means that during appending of logs-files that realize the merging process, a verification based on IMU-events is performed to write each records only once even it appears multiple times in source logs-files.
 
 ## Usage
 
