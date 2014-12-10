@@ -6,12 +6,16 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 
-* [csps-process - CSPS processing front-end](csps-process_beta 0.1) <br>
+* [csps-process - CSPS processing front-end](csps-process_beta 0.1)
 
 The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management and in 3D reconstruction data preparation. Documentation of those features are given by the following pages :  
 
-* [csps-view - result visualization](csps-view_beta 0.1) <br>
-* [csps-export - case-specific processed data exportation](csps-export_beta 0.1) <br>
+* [csps-view - result visualization](csps-view_beta 0.1)
+* [csps-export - case-specific processed data exportation](csps-export_beta 0.1)
+
+The suite comes also with tool related to OpenMVG for data preparation and for data post-processing such as a priori filtering of image pairs. The following pages give the documentation related to these softwares : 
+
+* [csps-omvg-frustum - Image pairs a priori filtering](csps-omvg-frustum_beta 0.1)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known issue. A strategy of logs-files pre-processing have been established through the following series of software that are documented on their respective page : 
 
