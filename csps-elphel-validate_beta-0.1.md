@@ -10,7 +10,7 @@ The _csps-elphel-audit_ software expect the following arguments and parameters. 
 
     --source -s
 
-    Directory that contains the logs-files considered as input.
+    Directory that contains the logs-files to validate.
 
     --destination -d
 
