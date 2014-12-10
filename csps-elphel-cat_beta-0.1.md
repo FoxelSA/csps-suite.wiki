@@ -58,7 +58,7 @@ where the two timestamps are the event-logger timestamp and the master timestamp
     IMU 1400684086.024296
     ...
 
-where the GPS-events are displayed with event-logger timestamp and NMEA sentence, when IMU-events are dumps with event-logger timestamp only.
+where the GPS-events are displayed with event-logger timestamp and NMEA sentence when IMU-events are dumped with event-logger timestamp only.
 
 ## Compilation
 
