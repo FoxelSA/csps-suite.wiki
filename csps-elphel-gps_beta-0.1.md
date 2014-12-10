@@ -4,7 +4,7 @@ The _csps-elphel-gps_ software is designed for logs-file GPS-events decimation b
 
 The decimation of GPS-events is based on NMEA sentence block consistency. It assumes that for each GPS measure, a GGA, a GSA, a RMC and a VTG sentence have to be provided once. The GGA sentence are taken as reference meaning that only one GSA, one RMC and one VTG has to appear between two GGA sentence. The block is otherwise discarded.
 
-The timestamp reconstruction considers the RMC GPS-event timestamp as reference. Depending on camera event-logger mode, it rebuilds GPS-event timestamp up to five block away from the last reference. Otherwise, the sentence block are decimated.
+The timestamp reconstruction considers the RMC GPS-event timestamp as reference. Depending on camera event-logger mode, it rebuilds GPS-event timestamps up to five block away from the last detected reference. Otherwise, the sentences block are decimated.
 
 ## Usage
 
