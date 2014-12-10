@@ -24,7 +24,7 @@ The minimum tolerated size can be set using the following arguments and paramete
 
 ## Demonstration
 
-The following terminal output of the software considering logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device illustrates the validation process : 
+The following terminal output of the software is obtained considering logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
     ...
     Validating : log-container.log-00019
