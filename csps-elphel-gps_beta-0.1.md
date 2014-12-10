@@ -37,7 +37,7 @@ The following software output illustrates the decimation process using logs-file
     Decimating : log-container.log-00001
         13 GPS-event(s) lost
 
-Most of the time, some GPS-events are discarded mainly due to the fact that at start and at end of the camera capture, the sentence block are not complete. The decimation count can be much more higher in case of tunnels, where GPS signal is lost over a period of time.
+Most of the time, some GPS-events are discarded mainly due to the fact that at start and end of the camera capture, the sentences blocks are usually not complete. The decimation count can be much more higher in case of tunnels, where GPS signal is lost over a period of time.
 
 ## Compilation
 
