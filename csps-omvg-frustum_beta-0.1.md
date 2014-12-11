@@ -24,17 +24,17 @@ The _csps-omvg-frustum_ software expect the following parameters :
 
     MAC address of the considered camera device (unsensitive to case).
 
-    --gps-tag -g, --gps-mod -m
+    --gps-tag -g, --gps-mod -n
 
     CSPS-tag of the GPS device and CSPS-module to consider for query on
     CSPS, respectively.
 
-    --imu-tag -i, --imu-mod -k
+    --imu-tag -i, --imu-mod -s
 
     CSPS-tag of the IMU device and CSPS-module to consider for query on
     CSPS, respectively.
 
-    --plane-near -n, --plane-far -f
+    --plane-near -e, --plane-far -f
 
     Near and far plane distance to the lens focal point, in meters, used
     to build the sensors frustum.
@@ -52,8 +52,8 @@ A typical call to the software is given by the following command :
                  -l /some/other/path/list.txt \
                  -r /some/third/path/pairs.txt \
                  -c AA:BB:CC:DD:EE:FF \
-                 -g ls20031 -m mod-SGNQF -i adis16375 -k mod-IFETI \
-                 -n 2.0 -f 50.0
+                 -g ls20031 -n mod-SGNQF -i adis16375 -s mod-IFETI \
+                 -e 2.0 -f 50.0
 
 where the used camera has to be given for calibration data access and where the CSPS is used to determine camera position and orientation during images capture. An example of input file is given by : 
 
