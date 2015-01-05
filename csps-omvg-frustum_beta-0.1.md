@@ -20,6 +20,11 @@ The _csps-omvg-frustum_ software expect the following parameters :
 
     Path to OpenMVG a priori pairs output file.
 
+    --mount-point -m
+
+    Standard directory structure mount point on the local filesystem for
+    calibration data access.
+
     --camera -c
 
     MAC address of the considered camera device (unsensitive to case).
@@ -51,7 +56,7 @@ A typical call to the software is given by the following command :
     csps-frustum -p /some/path/csps \
                  -l /some/other/path/list.txt \
                  -r /some/third/path/pairs.txt \
-                 -c AA:BB:CC:DD:EE:FF \
+                 -c AA-BB-CC-DD-EE-FF \
                  -g ls20031 -n mod-SGNQF -i adis16375 -s mod-IFETI \
                  -e 2.0 -f 50.0
 
