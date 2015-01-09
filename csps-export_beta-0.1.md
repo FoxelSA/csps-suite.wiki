@@ -4,7 +4,7 @@ The _csps-export_ software is used to convert data from processed CSPS structure
 
 ## Usage
 
-The _csps-export_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
+The _csps-export_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
     --path -p
 
