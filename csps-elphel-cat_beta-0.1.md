@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-cat_ software is mainly used to dump, in text format, the summurized content of [Elphel](http://www3.elphel.com/) camera logs-files. The information are dump by lines with distinction between events based on their type.
+The _csps-elphel-cat_ software is mainly used to dump, in text format, the summurized content of [Elphel](http://www3.elphel.com/) camera logs-files. The informations are dump by lines with distinction between events based on their type.
 
 The _csps-elphel-cat_ software is also used, through switch specification, to dump specific information about camera logs-files such as initial detected camera trigger timestamp.
 
