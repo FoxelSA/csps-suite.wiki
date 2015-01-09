@@ -43,8 +43,8 @@ The a priori filtering configuration expects the following arguments and paramet
 
     --plane-near -e, --plane-far -f
 
-    Near and far plane distance to the lens focal point, in meters, used
-    to build the sensors frustum.
+    Near and far plane distance to the lens focal point, in metres, used
+    to build the sensors frustums.
 
     --delay -d
 
