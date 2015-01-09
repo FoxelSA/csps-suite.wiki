@@ -25,11 +25,11 @@ The _csps-omvg-frustum_ software expect the following parameters. Starting with 
     Standard directory structure mount point on the local filesystem for
     calibration data access.
 
-The a priori filtering configuration expects the following arguments and parameters : 
-
     --camera -c
 
     MAC address of the considered camera device (unsensitive to case).
+
+The a priori filtering configuration expects the following arguments and parameters : 
 
     --gps-tag -g, --gps-mod -n
 
