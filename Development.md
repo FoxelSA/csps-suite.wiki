@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-* [Home page of release 0.1 (v0.1)](Home_beta 0.1)
+* [Home page of release 0.1 (v0.1)](Home)
 * [csps-elphel-audit](csps-elphel-audit)
 * [csps-elphel-cat](csps-elphel-cat)
 * [csps-elphel-decompose](csps-elphel-decompose)
