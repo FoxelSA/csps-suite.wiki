@@ -6,7 +6,7 @@ This assumption as the following origin : invalid data are carried by records wi
 
 ## Usage
 
-The _csps-elphel-audit_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
+The _csps-elphel-audit_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
     --source -s
 
