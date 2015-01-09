@@ -21,7 +21,7 @@
  * [Logs-file decompose](csps-elphel-decompose)
  * [Logs-file validate](csps-elphel-validate)
  * [Logs-file merge](csps-elphel-merge)
- * [logs-file GPS decimation](csps-elphel-gps)
+ * [Logs-file GPS decimation](csps-elphel-gps)
 
 &nbsp; Development : logs
 
