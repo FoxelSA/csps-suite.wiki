@@ -12,7 +12,7 @@ The _csps-process_ software expect the following arguments and parameters :
 
     --topology -t
 
-    CSPS topology file to consider for processing.
+    CSPS topology file to consider for CSPS processing.
 
 ## Demonstration
 
