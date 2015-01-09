@@ -6,7 +6,7 @@ This software, because of its implemented algorithm, allows to detect bad format
 
 ## Usage
 
-The _csps-elphel-decompose_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
+The _csps-elphel-decompose_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
     --source -s
 
