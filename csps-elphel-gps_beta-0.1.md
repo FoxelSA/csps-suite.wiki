@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-gps_ software is designed for logs-file GPS-events decimation based on deep verification of events consistency. Moreover, it also performs a reconstruction of the timestamp of GPS-events needed due to the choices of [Elphel](http://www3.elphel.com) manufacturer.
+The _csps-elphel-gps_ software is designed for logs-file GPS-events decimation based on deep verification of events consistency. Moreover, it also performs the reconstruction of the timestamps of GPS-events due to the choices of [Elphel](http://www3.elphel.com) manufacturer.
 
 The decimation of GPS-events is based on NMEA sentence block consistency. It assumes that for each GPS measure, a GGA, a GSA, a RMC and a VTG sentence have to be provided once. The GGA sentence are taken as reference meaning that only one GSA, one RMC and one VTG has to appear between two GGA sentence. The block is otherwise discarded.
 
