@@ -48,11 +48,11 @@ The _csps-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencie
 
 and the following provided sub-modules : 
 
-* __libcsps beta 0.2__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
+* __libcsps 0.2__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
 
-* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
+* __libinter 0.2.1__ <[libinter repository](https://github.com/FoxelSA/libinter)>
 
-* __libfastcal alpha__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
+* __libfastcal 1.1.1__ <[libfastcal repository](https://github.com/niam-foxel/libfastcal)>
 
 Documentation is built using doxygen.
 
