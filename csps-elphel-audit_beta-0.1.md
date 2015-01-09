@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-audit_, specific to [Elphel](http://www3.elphel.com/) manufacturer, allows to generate audits of camera logs-files provided after camera captures. The audit procedure consists in logs-files reading in order to extract important information that describe the logs-files.
+The _csps-elphel-audit_, specific to [Elphel](http://www3.elphel.com/) manufacturer, allows to generate audits of camera logs-files provided after camera captures. The audit procedure consists in logs-files reading in order to extract important informations that describe the logs-files.
 
 ## Usage
 
