@@ -8,7 +8,7 @@ The timestamp reconstruction considers the RMC GPS-event timestamp as reference.
 
 ## Usage
 
-The _csps-elphel-gps_ software expect the following stream arguments and parameters : 
+The _csps-elphel-gps_ software expects the following stream arguments and parameters : 
 
     --source -s
 
