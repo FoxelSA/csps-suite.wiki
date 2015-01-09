@@ -4,7 +4,7 @@ The _csps-process_ software is the front-end to the CSPS library implemented in 
 
 ## Usage
 
-The _csps-process_ software expect the following arguments and parameters : 
+The _csps-process_ software expects the following arguments and parameters : 
 
     --path -p
 
