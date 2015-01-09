@@ -6,7 +6,7 @@ This software is designed to provide a solution to hardware mutiple writing of t
 
 ## Usage
 
-The _csps-elphel-merge_ software expect the following stream arguments and parameters : 
+The _csps-elphel-merge_ software expects the following stream arguments and parameters : 
 
     --source -s
 
