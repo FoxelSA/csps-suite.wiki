@@ -5,14 +5,14 @@
 
 * [CSPS front-end](csps-process)
 
-&nbsp; Section : results
+&nbsp; Section : view and export
 
 * [Result visualization](csps-view)
 * [Result exportation](csps-export)
 
-&nbsp; Section : OpenMVG features
+&nbsp; Section : filtering
 
- * [A priori filtering - csps-omvg-frustum](csps-omvg-frustum)
+ * [A priori filtering](csps-omvg-frustum)
 
 &nbsp; Section : logs-files processing
 
