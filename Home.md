@@ -6,7 +6,7 @@ The _csps-suite_ is dedicated to CSPS processing using libcsps. It provides a se
 
 The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 
-* [CSPS processing front-end - csps-process](csps-process)
+* [CSPS front-end - csps-process](csps-process)
 
 The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
@@ -21,9 +21,9 @@ Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files pr
 
 * [Logs-file audit - csps-elphel-audit](csps-elphel-audit)
 * [Logs-file display - csps-elphel-cat](csps-elphel-cat)
-* [Logs-file decomposer - csps-elphel-decompose](csps-elphel-decompose)
-* [Logs-file validator - csps-elphel-validate](csps-elphel-validate)
-* [Logs-file merger - csps-elphel-merge](csps-elphel-merge)
+* [Logs-file decompose - csps-elphel-decompose](csps-elphel-decompose)
+* [Logs-file validate - csps-elphel-validate](csps-elphel-validate)
+* [Logs-file merge - csps-elphel-merge](csps-elphel-merge)
 * [logs-file GPS decimation - csps-elphel-gps](csps-elphel-gps)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
