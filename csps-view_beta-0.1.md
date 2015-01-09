@@ -4,7 +4,7 @@ The _csps-view_ software is used to display CSPS-processed structure in three di
 
 ## Usage
 
-The _csps-view_ software expect the following arguments and parameters. Starting with the stream arguments and parameters : 
+The _csps-view_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
     --path -p
 
