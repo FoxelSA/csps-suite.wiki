@@ -66,7 +66,7 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ]
     }
 
-The differents fields, including earth positioning, are related to FOXEL specific data storage and processing architecture.
+The different fields, including earth positioning, are related to FOXEL specific data storage and processing architecture.
 
 ## Compilation
 
