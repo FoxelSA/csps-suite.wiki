@@ -13,7 +13,7 @@ The following features exploits the CSPS-processed logs-files in differents cont
 * [Result visualization - csps-view](csps-view_beta 0.1)
 * [Result exportation - csps-export](csps-export_beta 0.1)
 
-The suite comes also with a tool related to OpenMVG for a priori filtering of image pairs. The following page give the documentation related to this feature : 
+The suite comes also with a tool related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs. The following page give the documentation related to this feature : 
 
 * [A priori filtering - csps-omvg-frustum](csps-omvg-frustum_beta 0.1)
 
