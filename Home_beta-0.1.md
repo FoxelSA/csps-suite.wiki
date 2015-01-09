@@ -13,18 +13,18 @@ The following features exploits the CSPS-processed logs-files in differents cont
 * [Result visualization - csps-view](csps-view_beta 0.1)
 * [Result exportation - csps-export](csps-export_beta 0.1)
 
-The suite comes also with tool related to OpenMVG for data preparation and for data post-processing such as a priori filtering of image pairs. The following pages give the documentation related to these softwares : 
+The suite comes also with a tool related to OpenMVG for a priori filtering of image pairs. The following page give the documentation related to this feature : 
 
-* [csps-omvg-frustum - Image pairs a priori filtering](csps-omvg-frustum_beta 0.1)
+* [A priori filtering - csps-omvg-frustum](csps-omvg-frustum_beta 0.1)
 
-Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known issue. A strategy of logs-files pre-processing have been established through the following series of software that are documented on their respective page : 
+Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
-* [csps-elphel-audit - logs-file audit](csps-elphel-audit_beta 0.1)
-* [csps-elphel-cat - logs-file display](csps-elphel-cat_beta 0.1)
-* [csps-elphel-decompose - logs-file decomposer](csps-elphel-decompose_beta 0.1)
-* [csps-elphel-validate - logs-file validator](csps-elphel-validate_beta 0.1)
-* [csps-elphel-merge - logs-file merger](csps-elphel-merge_beta 0.1)
-* [csps-elphel-gps - logs-file GPS decimation](csps-elphel-gps_beta 0.1)
+* [Logs-file audit - csps-elphel-audit](csps-elphel-audit_beta 0.1)
+* [Logs-file display - csps-elphel-cat](csps-elphel-cat_beta 0.1)
+* [Logs-file decomposer - csps-elphel-decompose](csps-elphel-decompose_beta 0.1)
+* [Logs-file validator - csps-elphel-validate](csps-elphel-validate_beta 0.1)
+* [Logs-file merger - csps-elphel-merge](csps-elphel-merge_beta 0.1)
+* [logs-file GPS decimation - csps-elphel-gps](csps-elphel-gps_beta 0.1)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
