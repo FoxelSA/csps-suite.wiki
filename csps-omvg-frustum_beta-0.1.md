@@ -6,7 +6,7 @@ The OpenMVG list input file provides images engaged in the reconstruction proces
 
 ## Usage
 
-The _csps-omvg-frustum_ software expect the following parameters : 
+The _csps-omvg-frustum_ software expect the following parameters. Starting with the stream arguments and parameters : 
 
     --path -p
 
@@ -24,6 +24,8 @@ The _csps-omvg-frustum_ software expect the following parameters :
 
     Standard directory structure mount point on the local filesystem for
     calibration data access.
+
+The a priori filtering configuration expects the following arguments and parameters : 
 
     --camera -c
 
