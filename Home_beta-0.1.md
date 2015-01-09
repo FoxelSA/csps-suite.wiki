@@ -8,10 +8,10 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 * [CSPS processing front-end - csps-process](csps-process_beta 0.1)
 
-The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management and in 3D reconstruction data preparation. Documentation of those features are given by the following pages :  
+The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
-* [csps-view - result visualization](csps-view_beta 0.1)
-* [csps-export - case-specific processed data exportation](csps-export_beta 0.1)
+* [Result visualization - csps-view](csps-view_beta 0.1)
+* [Result exportation - csps-export](csps-export_beta 0.1)
 
 The suite comes also with tool related to OpenMVG for data preparation and for data post-processing such as a priori filtering of image pairs. The following pages give the documentation related to these softwares : 
 
