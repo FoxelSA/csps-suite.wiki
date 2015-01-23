@@ -15,7 +15,7 @@ The following features exploits the CSPS-processed logs-files in differents cont
 
 The suite comes also with a tool related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs. The following page give the documentation related to this feature : 
 
-* [A priori filtering - csps-omvg-frustum](csps-omvg-frustum)
+* [A priori filtering - csps-frustum](csps-frustum_beta 0.2)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
