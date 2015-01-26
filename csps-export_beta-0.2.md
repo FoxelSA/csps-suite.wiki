@@ -39,7 +39,7 @@ The CSPS tags specification are performed through the following arguments and pa
 
 ## Demonstration
 
-Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained : 
+Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained using _csps-export_ software : 
 
     {
     "gps":true,
@@ -96,7 +96,9 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ]
     }
 
-The different fields, including earth positioning, are related to FOXEL specific data storage and processing architecture.
+The different fields are related to FOXEL specific data storage and processing architecture. The JSON contains an header with a fields that indicates if GPS was available during camera capture session and two fields indicating the state of the data in FOXEL structure.
+
+The next field is an array of object each related to a single camera capture. It contains information about GPS measure, static camera detection, status of the capture, the capture timestamp, the GPS geoposition and the camera orientation.
 
 ## Compilation
 
