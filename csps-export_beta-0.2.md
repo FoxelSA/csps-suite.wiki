@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-export_ software is used to convert data from processed CSPS structure in desired format. For now, the software is able to generates a JSON file that contains geopositions and timestamps assciated with each camera record.
+The _csps-export_ software is used to convert data from processed CSPS structure into JSON file. The JSON file contains general information on considered CSPS processed structure and information about each camera capture such as geoposition and orientation. It also initialize JSON field that are completed by other software of the camera raw data processing.
 
 ## Usage
 
@@ -12,7 +12,8 @@ The _csps-export_ software expects the following arguments and parameters. Start
 
     --export -e
 
-    Path to the exportation file.
+    Path to the exportation file. This path can point to the previously
+    created JSON file for information update.
 
 The CSPS tags specification are performed through the following arguments and parameters : 
 
@@ -26,12 +27,15 @@ The CSPS tags specification are performed through the following arguments and pa
     CSPS-tag of the GPS device and CSPS-module to consider for query on 
     CSPS, respectively.
 
-Finally, the manual positioning specification can be done using the following arguments and parameters : 
+    --imu-tag -i, --imu-mod -s
 
-    --longitude -l, --latitude -t, --altitude -a
+    CSPS-tag of the IMU device and CSPS-module to consider for query on 
+    CSPS, respectively.
 
-    Geoposition to use as default in case camera capture was made without
-    GPS signal.
+    --still-tag -t, --still-mod -k
+
+    CSPS-tag of still range device and CSPS-module to consider for query
+    on CSPS, respectively.
 
 ## Demonstration
 
@@ -41,28 +45,54 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     "gps":true,
     "split":false,
     "preview":null,
-    "pose":[
+    "pose":
+    [
     {
-    "guess":true,
+    "gps":"repeat",
+    "still":true,
     "status":"unknown",
-    "folder":null,
-    "lng":6.13906021,
-    "lat":46.22288635,
-    "alt":401.19440185,
-    "sec":1393342299,
-    "usc":565618 
+    "sec":1400683814,
+    "usc":523612,
+    "lng":6.127393333333,
+    "lat":46.187331666667,
+    "alt":386.200000000000,
+    "rotation":
+    [
+    0.240269490167,
+    0.966186975807,
+    0.092787060633,
+    -0.960880739197,
+    0.250281264163,
+    -0.117991100442,
+    -0.137246484915,
+    -0.060798024118,
+    0.988668818684 
+    ]
     },
     ...
     {
-    "guess":false,
+    "gps":"valid",
+    "still":true,
     "status":"unknown",
-    "folder":null,
-    "lng":6.13210910,
-    "lat":46.22561099,
-    "alt":423.40014677,
-    "sec":1393342763,
-    "usc":242277 
-    }
+    "sec":1400683815,
+    "usc":523612,
+    "lng":6.127393333333,
+    "lat":46.187331666667,
+    "alt":386.200000000000,
+    "rotation":
+    [
+    0.239289145510,
+    0.966568732585,
+    0.091672371428,
+    -0.961217257552,
+    0.249147828080,
+    -0.117915304566,
+    -0.136825755383,
+    -0.059895749412,
+    0.988782417533 
+    ]
+    },
+    ...
     ]
     }
 
