@@ -11,7 +11,7 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
 * [Result visualization - csps-view](csps-view)
-* [Result exportation - csps-export](csps-export)
+* [Result exportation - csps-export](csps-export_beta 0.2)
 
 The suite comes also with a tool related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs. The following page give the documentation related to this feature : 
 
