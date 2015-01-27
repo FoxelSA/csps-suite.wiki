@@ -2,6 +2,8 @@
 
 The _csps-export_ software is used to convert data from processed CSPS structure into JSON file. The JSON file contains general information on considered CSPS processed structure and information about each camera capture such as geoposition and orientation. It also initialize JSON field that are completed by other software of the camera raw data processing.
 
+It is also designed to be able to consider a previous JSON file in order to update its content only considering the field that are not modified by other softwares keeping their modification unchaged.
+
 ## Usage
 
 The _csps-export_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
