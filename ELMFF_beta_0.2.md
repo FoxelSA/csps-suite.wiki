@@ -12,6 +12,10 @@ Considering a geoposition given by a longitude and a latitude _(&lambda;,&phi;)_
 
 The geoposition is called ELFF central point and is represented in red on the image. The green and blue axis are the ELFF euclidian frame associated to latitude and altitude, the green circle representing the earth mean radius and the dashed black circle gives the geoposition altitude.
 
-Considering a secondary geoposition _(&Lambda;,&Phi;)_
+Considering a secondary geoposition _(&Lambda;,&Phi;,H)_, its expression in ELFF is given by : 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&Lambda' = &Lambda - &lambda
+&nbsp;&nbsp;&nbsp;&nbsp;&Phi' = &Phi - &lambda
+&nbsp;&nbsp;&nbsp;&nbsp;H' = H - h
 
 ## Earth local metric flat frame
