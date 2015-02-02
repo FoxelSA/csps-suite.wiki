@@ -20,12 +20,12 @@ The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
-* [Logs-file audit - csps-elphel-audit](csps-elphel-audit)
-* [Logs-file display - csps-elphel-cat](csps-elphel-cat)
-* [Logs-file decompose - csps-elphel-decompose](csps-elphel-decompose)
-* [Logs-file validate - csps-elphel-validate](csps-elphel-validate)
-* [Logs-file merge - csps-elphel-merge](csps-elphel-merge)
-* [logs-file GPS decimation - csps-elphel-gps](csps-elphel-gps)
+* [Logs-file audit - csps-elphel-audit](csps-elphel-audit_beta 0.2)
+* [Logs-file display - csps-elphel-cat](csps-elphel-cat_beta 0.2)
+* [Logs-file decompose - csps-elphel-decompose](csps-elphel-decompose_beta 0.2)
+* [Logs-file validate - csps-elphel-validate](csps-elphel-validate_beta 0.2)
+* [Logs-file merge - csps-elphel-merge](csps-elphel-merge_beta 0.2)
+* [logs-file GPS decimation - csps-elphel-gps](csps-elphel-gps_beta 0.2)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
