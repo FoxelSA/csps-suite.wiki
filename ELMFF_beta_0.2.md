@@ -16,7 +16,7 @@ The geoposition is called _ELFF_ central point and is represented in _red_ on th
 
 where **x** and **y** vectors are associated with longitude and latitude, respectively.
 
-Considering a second geoposition _(&Lambda;,&Phi;,H)_, its _ELFF_ position _(&Lambda;',&Phi;',H') is computed as follows : 
+Considering a second geoposition _(&Lambda;,&Phi;,H)_, its _ELFF_ position _(&Lambda;',&Phi;',H')_ is computed as follows : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&Lambda;' = &Lambda; - &lambda; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = &Phi; - &phi; <br>
