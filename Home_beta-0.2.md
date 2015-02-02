@@ -16,7 +16,7 @@ The following features exploits the CSPS-processed logs-files in differents cont
 The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs and point-clouds earth alignment. The following page give the documentation related to those features : 
 
 * [A priori filtering - csps-frustum](csps-frustum_beta 0.2)
-* [Earth alignment - csps-earth](csps-earth_beta_0.2)
+* [Earth alignment - csps-earth](csps-earth_beta 0.2)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
