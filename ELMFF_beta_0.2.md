@@ -14,8 +14,8 @@ The geoposition is called ELFF central point and is represented in red on the im
 
 Considering a secondary geoposition _(&Lambda;,&Phi;,H)_, its expression in ELFF is given by : 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&Lambda' = &Lambda - &lambda
-&nbsp;&nbsp;&nbsp;&nbsp;&Phi' = &Phi - &lambda
+&nbsp;&nbsp;&nbsp;&nbsp;&Lambda;' = &Lambda; - &lambda; <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = &Phi; - &lambda; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;H' = H - h
 
 ## Earth local metric flat frame
