@@ -22,7 +22,7 @@ Considering a second geoposition _(&Lambda;,&Phi;,H)_, its _ELFF_ position _(&La
 &nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = &Phi; - &phi; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;H' = H - h
 
-It follows that this frame is not a metric frame, the longitude and latitude still being expressed in decimal degrees.
+It follows that this frame is not a metric frame, the longitude and latitude still being expressed in decimal degrees as altitude remains in metres.
 
 ## Earth local metric flat frame
 
