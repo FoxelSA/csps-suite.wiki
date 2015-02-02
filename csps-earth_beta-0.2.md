@@ -20,7 +20,7 @@ The _csps-earth_ software expects the following parameters. Starting with the st
 
     --output-ply -o
 
-   Path to the output Stanford triangle format file
+    Path to the output Stanford triangle format file
 
 CSPS devices and modules switches are provided using the following arguments and parameters : 
 
