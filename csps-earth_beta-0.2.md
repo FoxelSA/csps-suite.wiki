@@ -2,7 +2,7 @@
 
 The _csps-earth_ software is designed to align metric point-cloud to its earth position using GPS track of the camera used to generate the point-cloud. Deeply related to OpenMVG, the software expects rigid-rig files in which positions of camera are expressed in OpenMVG-frame.
 
-The geometrical center of the GPS track is considered as [_ELMFF_](ELMFF_beta 0.2) central point in which OpenMVG-frame and GPS track camera positions are aligned using an SVD decomposition to estimate rotation and translation that bring OpenMVG-frame camera position on GPS track.
+The geometrical center of the GPS track is considered as [_ELMFF_](ELMFF_beta 0.2) central point in which OpenMVG-frame and GPS track camera positions are aligned. An SVD decomposition is used to estimate rotation and translation that bring OpenMVG-frame camera positions on GPS track.
 
 ## Usage
 
