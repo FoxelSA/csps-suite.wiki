@@ -10,12 +10,16 @@ Considering a geoposition given by a longitude and a latitude _(&lambda;,&phi;)_
 <img src="https://github.com/FoxelSA/csps-suite/blob/master/doc/image/release-v0_2/csps-earth/ELMFF.png?raw=true" width="256"> 
 </p>
 
-The geoposition is called _ELFF_ central point and is represented in red on the image. The green and blue axis are the _ELFF_ euclidian frame associated to latitude and altitude, the green circle representing the earth mean radius and the dashed black circle gives the geoposition altitude.
+The geoposition is called _ELFF_ central point and is represented in _red_ on the image. The _green_ and _blue_ axis are the _ELFF_ euclidian frame associated to latitude and altitude, the green circle representing the earth mean radius and the dashed black circle gives the geoposition altitude circle. The frame attached is direct in the sense that we have : 
 
-Considering a secondary geoposition _(&Lambda;,&Phi;,H)_, its expression in _ELFF_ is given by : 
+&nbsp;&nbsp;&nbsp;&nbsp;**z** = **x** &times; **y**
+
+where **x** and **y** vectors are associated with longitude and latitude, respectively.
+
+Considering a second geoposition _(&Lambda;,&Phi;,H)_, its _ELFF_ position _(&Lambda;',&Phi;',H') is computed as follows : 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&Lambda;' = &Lambda; - &lambda; <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = &Phi; - &lambda; <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = &Phi; - &phi; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;H' = H - h
 
 It follows that this frame is not a metric frame, the longitude and latitude still being expressed in decimal degrees.
