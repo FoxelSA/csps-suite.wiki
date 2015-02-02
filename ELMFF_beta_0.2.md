@@ -10,4 +10,6 @@ Considering a geoposition given by a longitude and a latitude in decimal degrees
 <img src="https://github.com/FoxelSA/csps-suite/blob/master/doc/image/release-v0_2/csps-earth/ELMFF.png?raw=true" width="256"> 
 </p>
 
-The geoposition is called ELFF central point and is represented in red on the image. The green and blue axis are the ELFF euclidian frame associated to latitude and altitude.
+The geoposition is called ELFF central point and is represented in red on the image. The green and blue axis are the ELFF euclidian frame associated to latitude and altitude, the green circle representing the earth mean radius and the dashed black circle gives the geoposition altitude.
+
+## Earth local metric flat frame
