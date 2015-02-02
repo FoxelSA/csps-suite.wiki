@@ -10,6 +10,12 @@ This page gives access to development history. It gives the added features docum
 * [csps-export](csps-export_beta 0.2)
 * [csps-frustum](csps-frustum_beta 0.2)
 * [csps-earth](csps-earth_beta 0.2)
+* [csps-elphel-audit](csps-elphel-audit_beta 0.2)
+* [csps-elphel-cat](csps-elphel-cat_beta 0.2)
+* [csps-elphel-decompose](csps-elphel-decompose_beta 0.2)
+* [csps-elphel-validate](csps-elphel-validate_beta 0.2)
+* [csps-elphel-merge](csps-elphel-merge_beta 0.2)
+* [csps-elphel-gps](csps-elphel-gps_beta 0.2)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
