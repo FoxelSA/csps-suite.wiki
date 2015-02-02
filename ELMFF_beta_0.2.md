@@ -4,7 +4,7 @@ Considering geolocation applications, it is often useful to define a local metri
 
 ## Earth local flat frame
 
-Considering a geoposition given by a longitude and a latitude _(&lambda;,&phi;)_ in decimal degrees and an altitude _h_ in metres, the **R3** euclidian frame defined by the spherical frame attached to this geoposition is called _ELFF_ for earth local flat frame. The following image gives an two-dimensional illustration of the _ELFF_ frame : 
+Considering a geoposition given by a longitude and a latitude _(&lambda;,&phi;)_ in decimal degrees and an altitude _h_ in metres, the **R3** euclidian frame defined by the spherical coordinates frame attached to the geoposition is called _ELFF_ for earth local flat frame. The following image gives an two-dimensional illustration of the _ELFF_ frame : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/csps-suite/blob/master/doc/image/release-v0_2/csps-earth/ELMFF.png?raw=true" width="256"> 
