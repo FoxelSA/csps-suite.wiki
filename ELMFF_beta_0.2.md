@@ -1,6 +1,6 @@
 ## Overview
 
-Considering geolocation applications, it is often useful to define a local metric flat frame attached to a given location on earth. This page gives the definition of _ELMFF_, for earth local metric flat frame, used by some software of the suite. An example of application is given by metric point-cloud alignment with earth on the base of GPS track of the camera.
+Considering geolocation applications, it is often useful to define a local metric flat frame attached to a given location on earth. This page gives the definition of _ELMFF_, for earth local metric flat frame, used by some software of the suite. An example of application is the positioning of a metric point-cloud on earth.
 
 ## Earth local flat frame
 
