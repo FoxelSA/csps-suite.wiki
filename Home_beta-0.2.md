@@ -20,7 +20,7 @@ The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/
 
 In the context of earth positioning, a specific earth attached local frame is oftenly used by the different previous software. The following page gives a definition of this frame : 
 
-* [ELMFF - Earth local metric flat frame](ELMFF_beta_0.2)
+* [ELMFF - Earth local metric flat frame](ELMFF_beta 0.2)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
