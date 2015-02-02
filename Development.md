@@ -5,6 +5,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
+* [csps-process](csps-process_beta_0.2)
 * [csps-export](csps-export_beta 0.2)
 * [csps-frustum](csps-frustum_beta 0.2)
 * [csps-earth](csps-earth_beta 0.2)
@@ -12,13 +13,13 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.1 - Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home)
+* [csps-process](csps-process)
+* [csps-view](csps-view)
+* [csps-export](csps-export)
+* [csps-omvg-frustum](csps-omvg-frustum)
 * [csps-elphel-audit](csps-elphel-audit)
 * [csps-elphel-cat](csps-elphel-cat)
 * [csps-elphel-decompose](csps-elphel-decompose)
 * [csps-elphel-validate](csps-elphel-validate)
 * [csps-elphel-merge](csps-elphel-merge)
 * [csps-elphel-gps](csps-elphel-gps)
-* [csps-omvg-frustum](csps-omvg-frustum)
-* [csps-export](csps-export)
-* [csps-process](csps-process)
-* [csps-view](csps-view)
