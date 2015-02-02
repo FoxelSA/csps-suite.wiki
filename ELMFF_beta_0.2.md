@@ -36,4 +36,4 @@ where _R_ is the altitude of the central point from earth center. The transforma
 &nbsp;&nbsp;&nbsp;&nbsp;&Phi;' = ( &Phi; - &lambda; )s <br>
 &nbsp;&nbsp;&nbsp;&nbsp;H' = H - h
 
-Of coarse, _ELMFF_ can only be seen as a metric frame only for point that are near the central point. The metric biais increases with the distance to this central point.
+Of coarse, _ELMFF_ can only be seen as a metric frame only for points that remain near its central point. The metric error increases with the increase of the distance to _ELMFF_ central point.
