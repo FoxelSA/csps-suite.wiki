@@ -44,13 +44,13 @@ The CSPS tags specification are performed through the following arguments and pa
 Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained using _csps-export_ software : 
 
     {
-    "gps":true,
     "split":false,
     "preview":null,
     "pose":
     [
     {
     "gps":"repeat",
+    "imu":"valid",
     "still":true,
     "status":"unknown",
     "sec":1400683814,
@@ -74,6 +74,7 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ...
     {
     "gps":"valid",
+    "imu":"valid",
     "still":true,
     "status":"unknown",
     "sec":1400683815,
@@ -98,9 +99,9 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ]
     }
 
-The different fields are related to FOXEL specific data storage and processing architecture. The JSON contains an header with a fields that indicates if GPS was available during camera capture session. In addition, the header provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwars, typically [_rawdata-procedure_](https://github.com/FoxelSA/rawdata-procedures).
+The different fields are related to FOXEL specific data storage and processing architecture. The JSON contains an header that provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwars, typically [_rawdata-procedure_](https://github.com/FoxelSA/rawdata-procedures).
 
-The next field is an array of object each related to a single camera capture. It contains information about GPS measure, qualitative information on camera device motion, the capture timestamp seconds and microseconds parts, the GPS geoposition and the camera orientation matrix. The _status_ field is updated by other processing softwares to indicate the processing state of the camera capture.
+The next field is an array of object each related to a single camera capture. It contains information about GPS measure, IMU measure, qualitative information on camera device motion, the capture timestamp seconds and microseconds parts, the GPS geoposition and the camera orientation matrix. The _status_ field is updated by other processing softwares to indicate the processing state of the camera capture.
 
 ## Compilation
 
