@@ -79,7 +79,7 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
                 3.8619999999999999e+02,
                 6.1273933333333330e+00,
                 4.6187331666666658e+01,
-                0.0000000000000000e+00,
+                0.0000000000000000e+00
             ],
             "orientation":
             [
