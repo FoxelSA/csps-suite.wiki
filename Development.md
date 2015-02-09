@@ -9,7 +9,6 @@ This page gives access to development history. It gives the added features docum
 * [csps-view](csps-view_beta 0.2)
 * [csps-export](csps-export_beta 0.2)
 * [csps-frustum](csps-frustum_beta 0.2)
-* [csps-earth](csps-earth_beta 0.2)
 * [Earth local metric flat frame](ELMFF_beta 0.2)
 * [csps-elphel-audit](csps-elphel-audit_beta 0.2)
 * [csps-elphel-cat](csps-elphel-cat_beta 0.2)
