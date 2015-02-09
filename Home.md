@@ -44,8 +44,6 @@ The _csps-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencie
 
 * __freeglut3-dev__
 
-* __liblapack-dev__
-
 and the following provided sub-modules : 
 
 * __libcsps 0.2__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
