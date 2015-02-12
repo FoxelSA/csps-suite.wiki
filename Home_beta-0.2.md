@@ -55,9 +55,9 @@ and the following provided sub-modules :
 
 * __libcsps 0.3__ <[libcsps repository](https://github.com/FoxelSA/libcsps/tree/v0.3)>
 
-* __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libintertree/v0.3)>
+* __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.3)>
 
-* __libfastcal 1.2__ <[libfastcal repository](https://github.com/niam-foxel/libfastcaltree/v1.2)>
+* __libfastcal 1.2__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal/tree/v1.2)>
 
 Documentation is built using doxygen.
 
