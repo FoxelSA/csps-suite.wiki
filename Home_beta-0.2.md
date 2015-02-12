@@ -18,10 +18,6 @@ The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/
 * [A priori filtering - csps-frustum](csps-frustum_beta 0.2)
 * [Earth alignment - csps-earth](csps-earth_beta 0.2)
 
-In the context of earth positioning, a specific earth attached local frame is oftenly used by the different previous software. The following page gives a definition of this frame : 
-
-* [ELMFF - Earth local metric flat frame](ELMFF_beta 0.2)
-
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
 * [Logs-file audit - csps-elphel-audit](csps-elphel-audit_beta 0.2)
