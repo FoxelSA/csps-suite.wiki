@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-process_ software is the front-end to the CSPS library implemented in the [libcsps](https://github.com/FoxelSA/libcsps) library. It is responsible to make the link between processing structure, topology file and the library front-end function.
+The _csps-process_ software is the front-end to the CSPS library implemented in the [libcsps](https://github.com/FoxelSA/libcsps). It is responsible to make the link between processing structure, topology file and the library front-end function.
 
 ## Usage
 
@@ -8,7 +8,7 @@ The _csps-process_ software expects the following arguments and parameters :
 
     --path -p
 
-    Path to the CSPS-unprocessed structure (directory).
+    Path to the CSPS directory structure.
 
     --topology -t
 
