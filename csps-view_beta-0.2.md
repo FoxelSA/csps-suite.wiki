@@ -35,7 +35,7 @@ Using this software on a CSPS-processed structure obtained using an [eyesis4pi](
 <img src="https://github.com/FoxelSA/csps-suite/blob/master/doc/image/release-v0_2/csps-view/topology-example.png?raw=true" width="512"> 
 </p>
 
-The _red_, _green_ and _blue_ major axis represents respectively earth longitude, latitude and altitude in the [ELMFF](ELMFF). For performance purpose, the central point of the ELMFF used for data representation is on the first camera capture position.
+The _red_, _green_ and _blue_ major axis represents respectively earth longitude, latitude and altitude in the simple earth local flat frame. For performance purpose, the central point of the flat frame used for data representation is on the first camera capture position.
 
 The _red_, _green_ and _blue axis attached to each camera capture position gives the camera attached frame and correspond to the _x_, _y_ and _z_ axis, respectively.
 
