@@ -37,7 +37,7 @@ Using this software on a CSPS-processed structure obtained using an [eyesis4pi](
 
 The _red_, _green_ and _blue_ major axis represents respectively earth longitude, latitude and altitude in the simple earth local flat frame. For performance purpose, the central point of the flat frame used for data representation is on the first camera capture position.
 
-The _red_, _green_ and _blue axis attached to each camera capture position gives the camera attached frame and correspond to the _x_, _y_ and _z_ axis, respectively.
+The _red_, _green_ and _blue axis attached to each camera capture position gives the camera attached frame and correspond to the _x_ , _y_ and _z_ axis, respectively.
 
 To move the point of view, the mouse and keyboard are used. Maintaining the left-button of the mouse allows to rotate to viewpoint. Maintining the right-button allow to move forward and backward in the direction of view. The mouse wheel can be used to change viewpoint altitude.
 
