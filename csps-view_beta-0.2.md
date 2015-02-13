@@ -39,7 +39,7 @@ The _red_, _green_ and _blue_ major axis represents respectively earth longitude
 
 The _red_, _green_ and _blue_ axis attached to each camera capture position gives the camera attached frame and correspond to the _x_, _y_ and _z_ axis, respectively.
 
-To move the point of view, the mouse and keyboard are used. Maintaining the left-button of the mouse allows to rotate to viewpoint. Maintining the right-button allow to move forward and backward in the direction of view. The mouse wheel can be used to change viewpoint altitude.
+To move the point of view, the mouse and keyboard are used. Maintaining the left-button of the mouse allows to rotate the viewpoint. Maintining the right-button allows to move forward and backward in the direction of viewpoint. The mouse wheel can be used to change viewpoint altitude.
 
 ## Compilation
 
