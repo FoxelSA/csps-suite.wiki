@@ -8,7 +8,7 @@ The _csps-view_ software expects the following arguments and parameters. Startin
 
     --path -p
 
-    Path to the CSPS-processed structure (directory).
+    Path to the CSPS directory structure.
 
 The CSPS tags are specified using the following arguments and parameters : 
 
