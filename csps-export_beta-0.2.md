@@ -10,7 +10,7 @@ The _csps-export_ software expects the following arguments and parameters. Start
 
     --path -p
 
-    Path to the CSPS-processed structure (directory).
+    Path to the CSPS directory structure.
 
     --export -e
 
