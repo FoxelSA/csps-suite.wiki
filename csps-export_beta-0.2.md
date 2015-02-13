@@ -15,7 +15,7 @@ The _csps-export_ software expects the following arguments and parameters. Start
     --export -e
 
     Path to the exportation file. This path can point to the previously
-    created JSON file for information update.
+    created JSON file for update.
 
 The CSPS tags specification are performed through the following arguments and parameters : 
 
