@@ -4,7 +4,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.2 - Release 0.2 (master)**
 
-* [Home page of release 0.2 (v0.2)](Home_beta 0.2)
+* [Home page of release 0.2 (v0.2)](Home)
 * [csps-process](csps-process)
 * [csps-view](csps-view)
 * [csps-export](csps-export)
