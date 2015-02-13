@@ -101,7 +101,7 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
 
 The different fields are related to FOXEL specific data storage and processing architecture. The JSON contains an header that provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically [_rawdata-procedure_](https://github.com/FoxelSA/rawdata-procedures).
 
-The next field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamp seconds and microseconds parts, the camera position (WGS84) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicates _null_.
+The next field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamp seconds and microseconds parts, the camera position (WGS84) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate _null_.
 
 ## Compilation
 
