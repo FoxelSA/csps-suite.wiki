@@ -10,7 +10,7 @@ The _csps-frustum_ software expects the following parameters. Starting with the 
 
     --path -p
 
-    Path to the CSPS-processed structure (directory).
+    Path to the CSPS directory structure.
 
     --list -l
 
