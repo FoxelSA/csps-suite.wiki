@@ -18,7 +18,7 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-* [Home page of release 0.1 (v0.1)](Home)
+* [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [csps-process](csps-process)
 * [csps-view](csps-view)
 * [csps-export](csps-export)
