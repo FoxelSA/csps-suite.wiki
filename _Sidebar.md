@@ -12,7 +12,7 @@
 
 &nbsp; Section : filtering
 
- * [A priori filtering](csps-omvg-frustum)
+ * [A priori filtering](csps-frustum)
 
 &nbsp; Section : logs-files processing
 
