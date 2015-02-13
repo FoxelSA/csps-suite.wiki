@@ -13,7 +13,7 @@ The following features exploits the CSPS-processed logs-files in differents cont
 * [Result visualization - csps-view](csps-view_beta 0.2)
 * [Result exportation - csps-export](csps-export_beta 0.2)
 
-The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs and point-clouds earth alignment. The following page give the documentation related to those features : 
+The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs. The following page give the documentation related to this feature : 
 
 * [A priori filtering - csps-frustum](csps-frustum_beta 0.2)
 
