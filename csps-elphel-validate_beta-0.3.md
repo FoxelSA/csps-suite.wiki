@@ -2,7 +2,7 @@
 
 The _csps-elphel-validate_ software is used to validate logs-files coming from [Elphel](http://www3.elphel.com/) camera devices. The validation is based on logs-files size, assuming that logs-files under a given amount of bytes should contain invalid data.
 
-Moreover, the validation process checks each logs-files record and removes records that do not pass the validity test. The record validation test is based on expected binary patterns in records bytes.
+Moreover, the validation process checks each logs-files record and removes records that fail to the validity test. The record validity test is based on expected binary patterns in records bytes.
 
 ## Usage
 
