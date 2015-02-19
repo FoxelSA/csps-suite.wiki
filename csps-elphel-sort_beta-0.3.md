@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-sort_ software 
+The _csps-elphel-sort_ software is used to sort records of logs-file coming from [Elphel](http://www3.elphel.com/) camera devices according to their timestamp, in growing order. Events are considered only through their timestamp without separating the records type.
 
 ## Usage
 
