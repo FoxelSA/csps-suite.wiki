@@ -1,8 +1,6 @@
 ## Overview
 
-The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect IMU-events based event-logger timestamp anomalous intervals. As anomaly is detected, the software creates different files to separates the content of the considered logs-file.
-
-This software, because of its implemented algorithm, allows to detect bad formated logs-file records that appear with inconsistant timestamps. As a results, the records that carry such anomalies are naturally separated from the valid records.
+The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect event-logger record timestamps anomalous intervals. As anomaly is detected, the software creates different logs-files to separates continuous event-logger record segments. Anomaly is defined by the software as two timestamp separated by an time intervalle over a threshold.
 
 ## Usage
 
