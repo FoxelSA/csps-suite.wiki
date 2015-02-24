@@ -20,7 +20,7 @@ The splitting configuration is made through the following arguments and paramete
     --interval -i
 
     Minimal interval duration, in floating point seconds, between two
-    IMU-events timestamps that trigger a decomposition.
+    event timestamps that trigger a decomposition.
 
 ## Demonstration
 
