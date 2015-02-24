@@ -7,6 +7,7 @@ This page gives access to development history. It gives the added features docum
 * [csps-elphel-decompose](csps-elphel-decompose_beta 0.3)
 * [csps-elphel-sort](csps-elphel-sort_beta 0.3)
 * [csps-elphel-validate](csps-elphel-validate_beta 0.3)
+* [csps-elphel-merge](csps-elphel-merge_beta 0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
