@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect event-logger record timestamps anomalous intervals. As anomaly is detected, the software creates different logs-files to separates continuous event-logger record segments. Anomaly is defined by the software as two timestamp separated by an time intervalle over a threshold.
+The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect event-logger record timestamps anomalous intervals. When an anomaly is detected, the software creates different logs-files to separates continuous event-logger record segments. Anomaly is defined by the software as two timestamps separated by an time intervalle above a threshold.
 
 ## Usage
 
