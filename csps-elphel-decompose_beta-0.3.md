@@ -2,6 +2,8 @@
 
 The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect event-logger record timestamps anomalous intervals. When an anomaly is detected, the software creates different logs-files to separates continuous event-logger record segments. Anomaly is defined by the software as two timestamps separated by an time intervalle above a threshold.
 
+One has to keep in mind that logs-files decomposition should be used only after events timestamp-based sorting. Otherwise, the splitting condition can be triggered by type-asynchronous events storage.
+
 ## Usage
 
 The _csps-elphel-decompose_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
@@ -50,9 +52,7 @@ Considering logs-files coming from and [eyesis4pi](http://www3.elphel.com/eyesis
     Decomposing : log-source.log-00003
         log-container.log-00020
 
-On this example, the first source logs-file is splitted in _12_ segments due to IMU-events interval that trigger the splitting condition. The second source logs-file is splitted in _7_ segments when the last one remains the same in the output directory as if a copy was performed.
-
-Because splitting condition is based on IMU-events, it is possible that an other event, like GPS or master, occurs just between the two IMU-events that define a split. In this case, the event is simply discarded. This is indicated by the event loss counter on the software output.
+On this example, the first source logs-file is splitted in _12_ segments due to events interval that trigger the splitting condition. The second source logs-file is splitted in _7_ segments when the last one remains the same in the output directory as if a copy was performed.
 
 ## Compilation
 
