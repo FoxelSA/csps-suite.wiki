@@ -27,31 +27,19 @@ The splitting configuration is made through the following arguments and paramete
 
 Considering logs-files coming from and [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the software output is given by : 
 
-    Decomposing : log-source.log-00001
+    ...
+    Decomposing : log-container.log-00002
         log-container.log-00001
-        log-container.log-00002 - 0 event loss(es)
-        log-container.log-00003 - 0 event loss(es)
-        log-container.log-00004 - 0 event loss(es)
-        log-container.log-00005 - 0 event loss(es)
-        log-container.log-00006 - 0 event loss(es)
-        log-container.log-00007 - 0 event loss(es)
-        log-container.log-00008 - 0 event loss(es)
-        log-container.log-00009 - 0 event loss(es)
-        log-container.log-00010 - 0 event loss(es)
-        log-container.log-00011 - 0 event loss(es)
-        log-container.log-00012 - 0 event loss(es)
-    Decomposing : log-source.log-00002
-        log-container.log-00013
-        log-container.log-00014 - 0 event loss(es)
-        log-container.log-00015 - 0 event loss(es)
-        log-container.log-00016 - 0 event loss(es)
-        log-container.log-00017 - 0 event loss(es)
-        log-container.log-00018 - 0 event loss(es)
-        log-container.log-00019 - 0 event loss(es)
-    Decomposing : log-source.log-00003
-        log-container.log-00020
+        log-container.log-00002
+        log-container.log-00003
+        log-container.log-00004
+    Decomposing : log-container.log-00005
+        log-container.log-00005
+    Decomposing : log-container.log-00001
+        log-container.log-00006
+    ...
 
-On this example, the first source logs-file is splitted in _12_ segments due to events interval that trigger the splitting condition. The second source logs-file is splitted in _7_ segments when the last one remains the same in the output directory as if a copy was performed.
+On this example, the first source logs-file is splitted in four sequences due to anomalous events records interval that trigger the splitting condition. The two others logs-files remains unchanged through this decomposition process.
 
 ## Compilation
 
