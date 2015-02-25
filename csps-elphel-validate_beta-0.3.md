@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-validate_ software is used to validate logs-files coming from [Elphel](http://www3.elphel.com/) camera devices. Each event record is validated individually by checking if it has been filled with random data. The event record validation is based on a probability check that is safe but not fullproof : the probability for an invalid event record to pass through the validation is near 6e-08.
+The _csps-elphel-validate_ software is used to validate logs-files coming from [Elphel](http://www3.elphel.com/) camera devices. Each event record is validated individually by checking if it has been filled with random data. The event record validation is based on a probabilist check that is safe but not fullproof : the probability for an invalid event record to pass through the validation is near 6e-08.
 
 ## Usage
 
