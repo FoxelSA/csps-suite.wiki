@@ -14,12 +14,6 @@ The _csps-elphel-audit_ software expects the following arguments and parameters.
 
     Directory that recieves the validated logs-files.
 
-The minimum tolerated size can be set using the following arguments and parameters : 
-
-    --minimum-size -m
-
-    Minimum size, in bytes, above which logs-file are validated.
-
 ## Demonstration
 
 The following terminal output of the software is obtained considering logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
