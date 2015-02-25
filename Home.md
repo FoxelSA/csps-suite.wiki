@@ -62,7 +62,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/csps-suite.git --recursive
     $ cd csps-suite
-    $ git checkout v0.1
+    $ git checkout v0.2
 
 To build sub-modules and binaries with make, use the command : 
 
