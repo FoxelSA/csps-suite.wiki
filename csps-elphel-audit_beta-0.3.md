@@ -8,7 +8,7 @@ The _csps-elphel-audit_ software expects the following arguments and parameters 
 
     --path -p
 
-    Path to the directory that contains the logs-files to audit.
+    Directory that containing the logs-files to audit.
 
 ## Demonstration
 
