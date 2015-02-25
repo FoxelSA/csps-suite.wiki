@@ -1,8 +1,8 @@
 ## Overview
 
-The _csps-elphel-merge_ software merges the logs-files provided in the source directory. The merge is performed chronologically on the base of IMU-events timestamp from oldest to most recent, taking the first IMU-events found in each source logs-file as reference.
+The _csps-elphel-merge_ software merges the logs-files provided in the source directory. The merge is performed chronologically on the base of events records timestamps from oldest to most recent, taking the first event record found in each source logs-file as reference.
 
-This software is designed to provide a solution to hardware mutiple writing of the same block of records. It means that during appending of logs-files that realize the merging process, a verification based on IMU-events is performed to write each records only once even it appears multiple times in source logs-files.
+This software is designed to provide a solution to hardware mutiple writing of the same block of records. It means that during appending of logs-files that realize the merging process, a verification based on events records timestamps is performed to write each records only once even an it appears multiple times in source logs-files.
 
 ## Usage
 
@@ -21,47 +21,18 @@ The _csps-elphel-merge_ software expects the following stream arguments and para
 The following output of the software was obtained considering logs-files from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
     Stacking for merge :
-        log-container.log-00013
-        log-container.log-00019
-        log-container.log-00004
-        log-container.log-00002
-        log-container.log-00016
-        log-container.log-00015
-        log-container.log-00010
-        log-container.log-00018
-        log-container.log-00006
         log-container.log-00003
-        log-container.log-00007
-        log-container.log-00005
-        log-container.log-00009
-        log-container.log-00017
-        log-container.log-00014
-        log-container.log-00008
         log-container.log-00001
-        log-container.log-00011
-        log-container.log-00012
+        log-container.log-00002
     Merging : log-container.log-00001
-        log-container.log-00017 - 0 event(s) lost
-        log-container.log-00004 - 16384 event(s) lost
-        log-container.log-00010 - 16384 event(s) lost
-        log-container.log-00003 - 16384 event(s) lost
-        log-container.log-00012 - 16384 event(s) lost
-        log-container.log-00009 - 16384 event(s) lost
-        log-container.log-00011 - 16384 event(s) lost
-        log-container.log-00016 - 16384 event(s) lost
-        log-container.log-00013 - 16384 event(s) lost
-        log-container.log-00007 - 16384 event(s) lost
-        log-container.log-00018 - 16384 event(s) lost
-        log-container.log-00019 - 16384 event(s) lost
-        log-container.log-00015 - 4466 event(s) lost
-        log-container.log-00001 - 11918 event(s) lost
-        log-container.log-00006 - 16384 event(s) lost
-        log-container.log-00005 - 16384 event(s) lost
-        log-container.log-00014 - 16384 event(s) lost
-        log-container.log-00008 - 16384 event(s) lost
-        log-container.log-00002 - 16384 event(s) lost
+        Appending log-container.log-00002
+        0 event(s) discared
+        Appending log-container.log-00001
+        121 event(s) discared
+        Appending log-container.log-00003
+        0 event(s) discared
 
-The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example shows the hardware rewriting issue solved through this software. It also indicates how many events are discarded due to records overlapp removal.
+The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example shows the hardware rewriting issue solved through this software. It also indicates how many events records are discarded due to records overlapp removal.
 
 ## Compilation
 
