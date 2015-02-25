@@ -14,6 +14,7 @@ This page gives access to development history. It gives the added features docum
 * [csps-export](csps-export_beta 0.3)
 * [csps-frustum](csps-frustum_beta 0.3)
 * [csps-process](csps-process_beta 0.3)
+* [csps-view](csps-view_beta 0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
