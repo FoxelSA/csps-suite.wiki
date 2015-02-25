@@ -1,8 +1,8 @@
 ## Overview
 
-The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect event-logger record timestamps anomalous intervals. When an anomaly is detected, the software creates different logs-files to separates continuous event-logger record segments. Anomaly is defined by the software as two timestamps separated by an time intervalle above a threshold.
+The _csps-elphel-decompose_ software allows to parse logs-files coming from [Elphel](http://www3.elphel.com/) camera devices in order to detect events records timestamps anomalous intervals. When an anomaly is detected, the software creates different logs-files to separates continuous event records sequences. Anomaly is defined by the software as two timestamps separated by an time intervalle above a threshold.
 
-One has to keep in mind that logs-files decomposition should be used only after events timestamp-based sorting of considered logs-files. Otherwise, the splitting condition can be triggered by asynchronous type-based events storage.
+One has to keep in mind that logs-files decomposition should be used only after events records timestamp-based sorting. Otherwise, the splitting condition can be triggered by asynchronous type-based events records storage.
 
 ## Usage
 
@@ -10,19 +10,18 @@ The _csps-elphel-decompose_ software expects the following arguments and paramet
 
     --source -s
 
-    Path to the directory that contains the logs-files to decompose.
+    Directory that contains the logs-files to decompose.
 
     --destination -d
 
-    Path to the directory that recieves the logs-files resulting from
-    decomposition process.
+    Directory that recieves the decomposed logs-files.
 
 The splitting configuration is made through the following arguments and parameters : 
 
     --interval -i
 
     Minimal interval duration, in floating point seconds, between two
-    event timestamps that trigger a decomposition.
+    events timestamps that trigger a decomposition.
 
 ## Demonstration
 
