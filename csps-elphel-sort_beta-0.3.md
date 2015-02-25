@@ -1,10 +1,10 @@
 ## Overview
 
-The _csps-elphel-sort_ software is used to sort events records of logs-file coming from [Elphel](http://www3.elphel.com/) camera devices according to their timestamp, in growing order. Events are considered only through their timestamp without distinguishing their type.
+The _csps-elphel-sort_ software is used to sort events records of logs-files coming from [Elphel](http://www3.elphel.com/) camera devices according to their timestamp, in growing order. Events are considered only through their timestamp without distinguishing their type.
 
 ## Usage
 
-The _csps-elphel-sort_ software expects the following arguments and parameters. The stream arguments and parameters are : 
+The _csps-elphel-sort_ software expects the following arguments and parameters : 
 
     --source -s
 
@@ -31,7 +31,7 @@ The following terminal output of the software is obtained considering logs-files
         Exported in log-container.log-00005
     ...
 
-The exported logs-files contains the exact same events records as their corresponding source logs-file but sorted according to their growing timestamp.
+The exported logs-files contains the exact same events records as their corresponding source logs-file but sorted in growing order according to their timestamp.
 
 ## Compilation
 
