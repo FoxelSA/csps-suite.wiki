@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-view_ software is used to display CSPS-processed structure in three dimensions in order to have an overview of the results. It considers camera captures as _position and orientation measure points_ to represent the camera track in a simple local flat earth model.
+The _csps-view_ software is used to display CSPS-processed structure in three dimensions in order to have an overview of the results. It considers camera captures as position and orientation measure points to represent the camera track in a simple local flat earth model.
 
 ## Usage
 
