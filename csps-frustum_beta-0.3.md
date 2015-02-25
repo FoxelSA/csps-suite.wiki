@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-frustum_ software expect an input file, that belong to OpenMVG input files, containing the list of images used for three dimensional reconstruction. This software is designed to determine a priori image pairs, i.e. image that have a common scene, based on their frustums. It then engage the camera calibration and positioning.
+The _csps-frustum_ software expects an input file, that belong to OpenMVG input files, containing the list of images used for three dimensional reconstruction. This software is designed to determine a priori image pairs, i.e. image that have a common scene, based on their frustums. It then engages the camera calibration and positioning.
 
 The OpenMVG list input file provides images engaged in the reconstruction process line by line. The images name that starts each line has to respect the following format : the unix timestamp followed by an underscore, the micro-seconde part followed by a minus and the image channel number. The output file is built also by line giving the index of the considered image followed by the indexes of all images that passed the a priori filtering.
 
