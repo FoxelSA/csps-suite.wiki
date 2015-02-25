@@ -4,7 +4,7 @@ The _csps-elphel-validate_ software is used to validate logs-files coming from [
 
 ## Usage
 
-The _csps-elphel-audit_ software expects the following arguments and parameters. The stream arguments and parameters are : 
+The _csps-elphel-audit_ software expects the following arguments and parameters : 
 
     --source -s
 
