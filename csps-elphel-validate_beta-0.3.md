@@ -19,17 +19,18 @@ The _csps-elphel-audit_ software expects the following arguments and parameters.
 The following terminal output of the software is obtained considering logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
     ...
-    Validating : log-container.log-00019
-        Exported in log-container.log-00001
-    Validating : log-container.log-00004
-        Not exported
-    Validating : log-container.log-00002
-        Exported in log-container.log-00002
-    Validating : log-container.log-00016
-        Exported in log-container.log-00003
+    Validating : log-container.log-00003
+        Exported in log-container.log-00010
+        3 event(s) discared
+    Validating : log-container.log-00008
+        Exported in log-container.log-00011
+        0 event(s) discared
+    Validating : log-container.log-00015
+        Exported in log-container.log-00012
+        0 event(s) discared
     ...
 
-The second considered logs-file is the only one that was rejected by the validation process. All the other logs-files on this example passed the validation condition.
+The first logs-file pass the validation process losing three of its events records when the two others logs-files pass the validation without any modification.
 
 ## Compilation
 
