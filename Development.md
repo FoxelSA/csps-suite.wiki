@@ -13,6 +13,7 @@ This page gives access to development history. It gives the added features docum
 * [csps-elphel-validate](csps-elphel-validate_beta 0.3)
 * [csps-export](csps-export_beta 0.3)
 * [csps-frustum](csps-frustum_beta 0.3)
+* [csps-process](csps-process_beta 0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
