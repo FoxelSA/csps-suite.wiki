@@ -25,10 +25,6 @@ The following terminal output of the software is obtained considering logs-files
         Exported in log-container.log-00002
     Sorting : log-container.log-00002
         Exported in log-container.log-00003
-    Sorting : log-container.log-00007
-        Exported in log-container.log-00004
-    Sorting : log-container.log-00008
-        Exported in log-container.log-00005
     ...
 
 The exported logs-files contains the exact same events records as their corresponding source logs-file but sorted in growing order according to their timestamp.
