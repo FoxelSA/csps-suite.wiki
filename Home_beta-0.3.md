@@ -17,14 +17,15 @@ The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/
 
 * [csps-frustum - Inertial image filtering](csps-frustum_beta 0.3)
 
-Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
+Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
-* [Logs-file audit - csps-elphel-audit](csps-elphel-audit_beta 0.3)
-* [Logs-file display - csps-elphel-cat](csps-elphel-cat_beta 0.3)
-* [Logs-file decompose - csps-elphel-decompose](csps-elphel-decompose_beta 0.3)
-* [logs-file GPS decimation - csps-elphel-gps](csps-elphel-gps_beta 0.3)
-* [Logs-file merge - csps-elphel-merge](csps-elphel-merge_beta 0.3)
-* [Logs-file validate - csps-elphel-validate](csps-elphel-validate_beta 0.3)
+* [csps-elphel-audit - Auditing](csps-elphel-audit_beta 0.3)
+* [csps-elphel-cat - Content display](csps-elphel-cat_beta 0.3)
+* [csps-elphel-decompose - Automatic decomposition](csps-elphel-decompose_beta 0.3)
+* [csps-elphel-gps - GPS record processing](csps-elphel-gps_beta 0.3)
+* [csps-elphel-merge - Chronologic automatic merge](csps-elphel-merge_beta 0.3)
+* [csps-elphel-sort - Event-records sorting](csps-elphel-sort_beta 0.3)
+* [csps-elphel-validate - Random-records filtering](csps-elphel-validate_beta 0.3)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
