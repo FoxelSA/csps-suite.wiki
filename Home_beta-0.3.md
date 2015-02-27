@@ -8,7 +8,7 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 * [csps-process - CSPS processing front-end](csps-process_beta 0.3)
 
-The following features exploits the CSPS-processed logs-files in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
+The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
 * [Result visualization - csps-view](csps-view_beta 0.3)
 * [Result exportation - csps-export](csps-export_beta 0.3)
