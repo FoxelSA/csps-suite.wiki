@@ -10,12 +10,12 @@ The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ t
 
 The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
-* [Result visualization - csps-view](csps-view_beta 0.3)
-* [Result exportation - csps-export](csps-export_beta 0.3)
+* [csps-view - Results visualization](csps-view_beta 0.3)
+* [csps-export - Results specific exportation](csps-export_beta 0.3)
 
 The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs using camera inertial system. The following page give the documentation related to this feature : 
 
-* [A priori filtering - csps-frustum](csps-frustum_beta 0.3)
+* [csps-frustum - Inertial image filtering](csps-frustum_beta 0.3)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issue. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
