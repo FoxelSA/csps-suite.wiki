@@ -13,7 +13,7 @@ The following features exploits the CSPS processing results in differents contex
 * [Result visualization - csps-view](csps-view_beta 0.3)
 * [Result exportation - csps-export](csps-export_beta 0.3)
 
-The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs. The following page give the documentation related to this feature : 
+The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs using camera inertial system. The following page give the documentation related to this feature : 
 
 * [A priori filtering - csps-frustum](csps-frustum_beta 0.3)
 
