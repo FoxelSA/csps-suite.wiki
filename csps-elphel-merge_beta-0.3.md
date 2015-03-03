@@ -1,8 +1,6 @@
 ## Overview
 
-The _csps-elphel-merge_ software merges the logs-files provided in the source directory. The merge is performed chronologically on the base of events records timestamp from oldest to most recent, taking the first event record found in each source logs-file as reference.
-
-This software is designed to provide a solution to hardware mutiple writing of the same block of records. It means that during appending of logs-files that realize the merging process, a verification based on events records timestamp is performed to write each records only once even an it appears multiple times in source logs-file.
+The _csps-elphel-merge_ software merges the logs-files provided in the source directory. There is no condition on input logs-files appending the output logs-file order.
 
 ## Usage
 
@@ -20,19 +18,13 @@ The _csps-elphel-merge_ software expects the following stream arguments and para
 
 The following output of the software was obtained considering logs-files from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
-    Stacking for merge :
-        log-container.log-00003
-        log-container.log-00001
-        log-container.log-00002
     Merging : log-container.log-00001
-        Appending log-container.log-00002
-        0 event(s) discared
-        Appending log-container.log-00001
-        121 event(s) discared
-        Appending log-container.log-00003
-        0 event(s) discared
+        log-container.log-00011
+        log-container.log-00007
+        ...
+        log-container.log-00021
 
-The source logs-files are sorted by timestamp before to be appended in the output logs-file. One can see that this specific example shows the hardware rewriting issue solved through this software. It also indicates how many events records are discarded due to records overlapp removal.
+The order of logs-file appending depends mostly on the considered file system and the way it lists files in a directory.
 
 ## Compilation
 
