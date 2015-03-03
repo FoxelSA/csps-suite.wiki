@@ -1,10 +1,12 @@
 ## Overview
 
-The _csps-elphel-repair_ software is typically used after logs-files coming form [Elphel](http://www3.elphel.com/) camera device merging and sorting. Its role is to detect event records repetition and to specifically treat GPS event records.
+The _csps-elphel-repair_ software is used to repair most of the hardware malfunctions that appear in logs-files coming from [Elphel](http://www3.elphel.com/) camera device. This software has to be used on logs-files induced by the merge of logs-files coming from a single record session. Moreover, the merged logs-files should be sorted to ensure a reliable repairing of the logs-files. The automatic decomposition can the be used directly on this software output file, but an additional sort is safer.
 
-The repetition detection for IMU, master and extern events is based on event-logger timestamp analysis. The last timestamp of each event type is keept in order to detect multiple occurence of the same events.
+The software filtering procedure starts by the validation of each imported event records to detects if it has been filled with random data using a probabilistic algorithm. It then leave a probability of 5.9605e-08 of failure.
 
-The specific GPS event processing has to detect contigous groups of five GPS measure containing each four NMEA sentences. The first task of the software is to ensure that each group of twenty sentence has the expected structure, that are five consecutives blocks of NMEA GGA, GSA, RMC and VTG sentences, in this order based on the GPS clock. It the checks that each of the five GPS measure is valid and contain an exploitable geoposition. Finally, it detects multiple occurence of the same measures blocks group.
+With the exception of GPS event records, the software detects if records appear more than once in the input logs-file. In those cases, it only export the first found record in the output logs-file. This verification is based on event records timestamps. 
+
+The specific GPS event processing has to detect contigous groups of five GPS measures containing each four NMEA sentences. The first task of the software is to detect begining of the groups that are defined by the GGA sentence with nearest proximity to the lower integer seconds according to its GPS clock with a millisecond precision. It then ensure that each group of twenty sentences has the expected structure, that are five consecutives blocks of GGA, GSA, RMC and VTG sentences in this order. It also checks that the five blocks have the same integer GPS clock based on GGA and RMC sentences and assuming a five Hertz operating device. It finally checks that each of the five GPS measures is valid and contain an exploitable geoposition based on GGA fixes. The repeted groups of measures are also detected and discared.
 
 ## Usage
 
@@ -20,7 +22,7 @@ The _csps-elphel-repair_ software expects the following stream arguments and par
 
 ## Demonstration
 
-The following terminal output of the software is obtained considering the sorted logs-file obtained by merging logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
+The following terminal output of the software is obtained considering the sorted logs-file obtained by merging logs-files coming from a single record session of an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
 
     Repairing : log-container.log-00001
         log-container.log-00001 - 35 event(s) discared
