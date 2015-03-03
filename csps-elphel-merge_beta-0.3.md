@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-merge_ software merges the logs-files provided in the source directory. There is no condition on input logs-files appending the output logs-file order.
+The _csps-elphel-merge_ software merges the logs-files provided in the source directory. There is no condition on input logs-files appending order in the output logs-file.
 
 ## Usage
 
