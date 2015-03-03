@@ -1,6 +1,6 @@
 ## Overview
 
-The _csps-elphel-repair_ software is used to repair most of the hardware malfunctions that appear in logs-files coming from [Elphel](http://www3.elphel.com/) camera device. This software should be used on logs-files induced by the merge of logs-files coming from a single record session. Moreover, the merged logs-files should be sorted to ensure a reliable repairing of the logs-files. The automatic decomposition can the be used directly on this software output file, but an additional sort is safer.
+The _csps-elphel-repair_ software is used to repair most of the hardware malfunctions that appear in logs-files coming from [Elphel](http://www3.elphel.com/) camera device. This software should be used on logs-file induced by the merge of logs-files coming from a single record session. Moreover, the merged logs-files should be sorted to ensure a reliable repairing of the logs-files. The automatic decomposition can the be used directly on this software output file, but an additional sort is safer.
 
 The software filtering procedure starts by the validation of each imported event records to detects if it has been filled with random data using a probabilistic algorithm. It then leave a probability of 5.9605e-08 of failure.
 
