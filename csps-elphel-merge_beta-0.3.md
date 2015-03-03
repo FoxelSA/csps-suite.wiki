@@ -24,7 +24,7 @@ The following output of the software was obtained considering logs-files from an
         ...
         log-container.log-00021
 
-The order of logs-file appending depends mostly on the considered file system and the way it lists files in a directory.
+The order of logs-files appending depends mostly on the considered file system and the way it lists files in a directory.
 
 ## Compilation
 
