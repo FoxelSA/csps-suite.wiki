@@ -6,25 +6,25 @@ The _csps-suite_ is dedicated to CSPS processing using _libcsps_. It provides a 
 
 The main feature provided by _csps-suite_ is the actual front-end to _libcsps_ that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 
-* [csps-process - CSPS processing front-end](csps-process_beta 0.3)
+* [csps-process - CSPS processing front-end](csps-process)
 
 The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in raw data representation and management. Documentation of those features are given by the following pages :  
 
-* [csps-view - Results visualization](csps-view_beta 0.3)
-* [csps-export - Results specific exportation](csps-export_beta 0.3)
+* [csps-view - Results visualization](csps-view)
+* [csps-export - Results specific exportation](csps-export)
 
 The suite comes also with tools related to [OpenMVG](https://github.com/openMVG/openMVG/) for a priori filtering of image pairs using camera inertial system. The following page give the documentation related to this feature : 
 
-* [csps-frustum - Inertial image filtering](csps-frustum_beta 0.3)
+* [csps-frustum - Inertial image filtering](csps-frustum)
 
 Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 
-* [csps-elphel-audit - Auditing](csps-elphel-audit_beta 0.3)
-* [csps-elphel-cat - Content display](csps-elphel-cat_beta 0.3)
-* [csps-elphel-decompose - Automatic decomposition](csps-elphel-decompose_beta 0.3)
-* [csps-elphel-merge - Event records merging](csps-elphel-merge_beta 0.3)
-* [csps-elphel-repair - Event records repairing](csps-elphel-repair_beta 0.3)
-* [csps-elphel-sort - Event records sorting](csps-elphel-sort_beta 0.3)
+* [csps-elphel-audit - Auditing](csps-elphel-audit)
+* [csps-elphel-cat - Content display](csps-elphel-cat)
+* [csps-elphel-decompose - Automatic decomposition](csps-elphel-decompose)
+* [csps-elphel-merge - Event records merging](csps-elphel-merge)
+* [csps-elphel-repair - Event records repairing](csps-elphel-repair)
+* [csps-elphel-sort - Event records sorting](csps-elphel-sort)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
