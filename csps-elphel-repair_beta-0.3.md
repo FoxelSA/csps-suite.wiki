@@ -20,6 +20,13 @@ The _csps-elphel-repair_ software expects the following stream arguments and par
 
 ## Demonstration
 
+The following terminal output of the software is obtained considering the sorted logs-file obtained by merging logs-files coming from an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device : 
+
+    Repairing : log-container.log-00001
+        log-container.log-00001 - 35 event(s) discared
+
+On this example _35_ event records have been removed throught the filtering procedure provided by the _csps-elphel-repair_ software.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
