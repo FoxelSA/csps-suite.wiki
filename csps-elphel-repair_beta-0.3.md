@@ -1,5 +1,11 @@
 ## Overview
 
+The _csps-elphel-repair_ software is typically used after logs-files coming form [Elphel](http://www3.elphel.com/) camera device merging and sorting. Its role is to detect event records repetition and to specifically treat GPS event records.
+
+The repetition detection for IMU, master and extern events is based on event-logger timestamp analysis. The last timestamp of each event type is keept in order to detect multiple occurence of the same events.
+
+The specific GPS event processing has to detect contigous groups of five GPS measure containing each four NMEA sentences. The first task of the software is to ensure that each group of twenty sentence has the expected structure, that are five consecutives blocks of NMEA GGA, GSA, RMC and VTG sentences, in this order based on the GPS clock. It the checks that each of the five GPS measure is valid and contain an exploitable geoposition. Finally, it detects multiple occurence of the same measures blocks group.
+
 ## Usage
 
 The _csps-elphel-repair_ software expects the following stream arguments and parameters : 
