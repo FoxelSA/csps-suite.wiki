@@ -19,9 +19,9 @@
  * [Logs-file audit](csps-elphel-audit)
  * [Logs-file display](csps-elphel-cat)
  * [Logs-file decompose](csps-elphel-decompose)
- * [Logs-file validate](csps-elphel-validate)
  * [Logs-file merge](csps-elphel-merge)
- * [Logs-file GPS decimation](csps-elphel-gps)
+ * [Logs-file repair](csps-elphel-repair)
+ * [Logs-file sort](csps-elphel-sort)
 
 &nbsp; Development : logs
 
