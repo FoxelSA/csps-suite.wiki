@@ -22,10 +22,9 @@ Due to inevitable hardware malfunctions, the _csps-suite_ provides logs-files pr
 * [csps-elphel-audit - Auditing](csps-elphel-audit_beta 0.3)
 * [csps-elphel-cat - Content display](csps-elphel-cat_beta 0.3)
 * [csps-elphel-decompose - Automatic decomposition](csps-elphel-decompose_beta 0.3)
-* [csps-elphel-gps - GPS records processing](csps-elphel-gps_beta 0.3)
-* [csps-elphel-merge - Chronological merging](csps-elphel-merge_beta 0.3)
-* [csps-elphel-sort - Event-records sorting](csps-elphel-sort_beta 0.3)
-* [csps-elphel-validate - Random-records filtering](csps-elphel-validate_beta 0.3)
+* [csps-elphel-merge - Event records merging](csps-elphel-merge_beta 0.3)
+* [csps-elphel-repair - Event records repairing](csps-elphel-repair_beta 0.3)
+* [csps-elphel-sort - Event records sorting](csps-elphel-sort_beta 0.3)
 
 Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
 
