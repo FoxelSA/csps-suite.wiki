@@ -7,7 +7,7 @@ The <i>csps-suite</i> is dedicated to CSPS processing using <i>libcsps</i>. It p
 ## Presentation
 
 <p align="justify">
-The main feature provided by <i>csps-suite</i> is the actual front-end to <i>libcsps</i> that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
+The main feature provided by <i>csps-suite</i> is the actual front-end to the <i>libcsps</i> that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 </p>
 
 * [csps-process - CSPS processing front-end](csps-process_v0.3)
