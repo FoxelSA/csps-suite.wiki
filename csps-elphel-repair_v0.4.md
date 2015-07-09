@@ -44,7 +44,7 @@ The following terminal output of the software is obtained considering the sorted
         log-container.log-00001 - 35 event(s) discarded
 
 <p align="justify">
-On this example <i>35</i> event records have been removed through the filtering procedure provided by the <i>csps-elphel-repair</i> software.
+On this example 35 event records have been removed through the filtering procedure provided by the <i>csps-elphel-repair</i> software.
 </p>
 
 ## Compilation
