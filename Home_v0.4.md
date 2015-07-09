@@ -10,7 +10,7 @@ The <i>csps-suite</i> is dedicated to CSPS processing using <i>libcsps</i>. It p
 The main feature provided by <i>csps-suite</i> is the actual front-end to the <i>libcsps</i> that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 </p>
 
-* [CSPS processing front-end - csps-process](csps-process_v0.3)
+* [CSPS processing front-end - csps-process](csps-process_v0.4)
 
 <p align="justify">
 The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in geodetic solutions and in data territorial representation and management. Documentation of those features are given by the following pages :  
