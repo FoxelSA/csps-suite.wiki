@@ -70,7 +70,7 @@ and the following provided sub-modules :
 
 * __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.3)>
 
-* __libfastcal 1.2__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal/tree/v1.2)>
+* __libfastcal 1.3__ <[libfastcal repository](https://github.com/FoxelSA/libfastcal/tree/v1.2)>
 
 <p align="justify">
 Documentation is built using doxygen.
