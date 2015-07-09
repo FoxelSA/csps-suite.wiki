@@ -7,16 +7,16 @@ This page gives access to development history. It gives the added features docum
 **Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
-* [csps-elphel-audit](csps-elphel-audit)
-* [csps-elphel-cat](csps-elphel-cat)
-* [csps-elphel-decompose](csps-elphel-decompose)
-* [csps-elphel-merge](csps-elphel-merge)
-* [csps-elphel-repair](csps-elphel-repair)
-* [csps-elphel-sort](csps-elphel-sort)
-* [csps-export](csps-export)
-* [csps-frustum](csps-frustum)
-* [csps-process](csps-process)
-* [csps-view](csps-view)
+* [csps-elphel-audit](csps-elphel-audit_v0.3)
+* [csps-elphel-cat](csps-elphel-cat_v0.3)
+* [csps-elphel-decompose](csps-elphel-decompose_v0.3)
+* [csps-elphel-merge](csps-elphel-merge_v0.3)
+* [csps-elphel-repair](csps-elphel-repair_v0.3)
+* [csps-elphel-sort](csps-elphel-sort_v0.3)
+* [csps-export](csps-export_v0.3)
+* [csps-frustum](csps-frustum_v0.3)
+* [csps-process](csps-process_v0.3)
+* [csps-view](csps-view_v0.3)
 
 **Release 0.2 (v0.2)**
 
