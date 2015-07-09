@@ -19,7 +19,7 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.3 (v0.3)**
 
-* [Home page of release 0.3 (v0.3)](Home)
+* [Home page of release 0.3 (v0.3)](Home_v0.3)
 * [csps-elphel-audit](csps-elphel-audit_v0.3)
 * [csps-elphel-cat](csps-elphel-cat_v0.3)
 * [csps-elphel-decompose](csps-elphel-decompose_v0.3)
