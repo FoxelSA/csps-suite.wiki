@@ -7,7 +7,7 @@ The <i>csps-elphel-sort</i> software is used to sort event records of logs-files
 ## Usage
 
 <p align="justify">
-The _csps-elphel-sort_ software expects the following arguments and parameters : 
+The <i>csps-elphel-sort</i> software expects the following arguments and parameters : 
 </p>
 
     --source -s
