@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>csps-process</i> software is the front-end to the <a href="https://github.com/FoxelSA/libcsps">CSPS library</a>. It is responsible to make the link between processing structure, topology file and the library front-end function.
+The <i>csps-process</i> software is the front-end to the <a href="https://github.com/FoxelSA/libcsps">CSPS library</a>. It is responsible to make the link between processing structure, topology file and the library front-end function. It is through this software that CSPS processing of the logs-files is achieved.
 </p>
 
 ## Usage
