@@ -4,8 +4,6 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
-**Beta 0.3.1**
-
 **Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
