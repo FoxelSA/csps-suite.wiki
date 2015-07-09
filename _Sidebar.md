@@ -12,12 +12,12 @@
 
 &nbsp; Section : logs-files processing
 
- * [Logs-file audit](csps-elphel-audit_v0.4)
- * [Logs-file display](csps-elphel-cat_v0.4)
- * [Logs-file decompose](csps-elphel-decompose_v0.4)
- * [Logs-file merge](csps-elphel-merge_v0.4)
- * [Logs-file repair](csps-elphel-repair_v0.4)
- * [Logs-file sort](csps-elphel-sort_v0.4)
+ * [Auditing of logs-files](csps-elphel-audit_v0.4)
+ * [Display of logs-files](csps-elphel-cat_v0.4)
+ * [Event records decomposition](csps-elphel-decompose_v0.4)
+ * [Event records merging](csps-elphel-merge_v0.4)
+ * [Event records repairing](csps-elphel-repair_v0.4)
+ * [Event records sorting](csps-elphel-sort_v0.4)
 
 &nbsp; Development : logs
 
