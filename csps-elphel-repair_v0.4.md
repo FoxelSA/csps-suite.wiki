@@ -5,7 +5,7 @@ The <i>csps-elphel-repair</i> software is used to repair most of the hardware ma
 </p>
 
 <p align="justify">
-The software filtering procedure starts by the validation of each imported event records to detects if it has been filled with random data using a probabilistic algorithm. It then leave a probability of 5.9605e-08 of failure.
+The software filtering procedure starts by the validation of each imported event records to detects if it has been filled with random data using a probabilistic algorithm. It then leaves a probability of 5.9605e-08 of failure.
 </p>
 
 <p align="justify">
