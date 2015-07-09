@@ -50,7 +50,7 @@ The CSPS tags specification are performed through the following arguments and pa
 ## Demonstration
 
 <p align="justify">
-Considering a CSPS-processed structure obtained using an <a href="http://www3.elphel.com/eyesis-4pi">eyesis4pi</a> camera device in Geneva, the following JSON output is obtained using <i>csps-export</i> software : 
+Considering a CSPS-processed structure obtained using an <a href="http://www3.elphel.com/eyesis-4pi">eyesis4pi</a> camera device in Geneva, the following <i>JSON</i> output is obtained using <i>csps-export</i> software : 
 </p>
 
     {
