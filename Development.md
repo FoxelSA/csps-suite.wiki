@@ -1,8 +1,12 @@
 ## Development
 
+<p align="justify">
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
+</p>
 
-**Beta 0.3 - Release 0.3 (v0.3)**
+**Beta 0.3.1**
+
+**Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
 * [csps-elphel-audit](csps-elphel-audit)
@@ -16,7 +20,7 @@ This page gives access to development history. It gives the added features docum
 * [csps-process](csps-process)
 * [csps-view](csps-view)
 
-**Beta 0.2 - Release 0.2 (v0.2)**
+**Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_v0.2)
 * [csps-elphel-audit](csps-elphel-audit_v0.2)
@@ -30,7 +34,7 @@ This page gives access to development history. It gives the added features docum
 * [csps-process](csps-process_v0.2)
 * [csps-view](csps-view_v0.2)
 
-**Beta 0.1 - Release 0.1 (v0.1)**
+**Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [csps-elphel-audit](csps-elphel-audit)
