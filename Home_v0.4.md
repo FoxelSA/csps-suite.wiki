@@ -16,8 +16,8 @@ The main feature provided by <i>csps-suite</i> is the actual front-end to the <i
 The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in geodetic solutions and in data territorial representation and management. Documentation of those features are given by the following pages :  
 </p>
 
-* [Results visualization - csps-view](csps-view_v0.3)
-* [Results specific exportation - csps-export](csps-export_v0.3)
+* [Results visualization - csps-view](csps-view_v0.4)
+* [Results exportation - csps-export](csps-export_v0.3)
 
 <p align="justify">
 In order to handle hardware inappropriate usage, the <i>csps-suite</i> provides logs-files analysis and repair softwares to solve every known hardware issues in this context. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
