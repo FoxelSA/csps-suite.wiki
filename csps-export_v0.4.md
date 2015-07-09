@@ -24,7 +24,7 @@ The <i>csps-export</i> software expects the following arguments and parameters. 
     created JSON file for update.
 
 <p align="justify">
-The CSPS tags specification are performed through the following arguments and parameters : 
+The CSPS stream tags specification are performed through the following arguments and parameters : 
 </p>
 
     --cam-tag -c, --cam-mod -m
