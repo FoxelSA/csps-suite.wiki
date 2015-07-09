@@ -16,6 +16,10 @@ With the exception of <i>GPS</i> event records, the software detects if records 
 The specific <i>GPS</i> event records processing has to detect contiguous groups of five <i>GPS</i> measures containing each four <i>NMEA</i> sentences. The first task of the software is to detect beginning of the groups that are defined by the <i>GGA</i> sentence with nearest proximity to the lower integer seconds according to its <i>GPS</i> clock with a millisecond precision. It then ensures that each group of twenty sentences has the expected structure, that is five consecutive blocks of <i>GGA</i>, <i>GSA</i>, <i>RMC</i> and <i>VTG</i> sentences in this order. It also checks that the five blocks have the same integer <i>GPS</i> clock based on <i>GGA</i> and <i>RMC</i> sentences and assuming a five Hertz operating device. It finally checks that each of the five <i>GPS</i> measures is valid and contain an exploitable geoposition based on <i>GGA</i> fixes. The repeated groups of measures are also detected and discarded.
 </p>
 
+<p align="justify">
+Master events are also subject to a specific filtering procedure. In some rare occasions, master timestamps are far away from their synchronization timestamp. In those cases, the events that carry such anomaly are simply removed from the logs-files.
+</p>
+
 ## Usage
 
 <p align="justify">
