@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>csps-elphel-repair</i> software is used to repair most of the hardware malfunctions that appear in logs-files coming from <a href="http://www3.elphel.com/">Elphel</a> camera device. This software should be used on logs-file induced by the merge of logs-files coming from a single record session. Moreover, the merged logs-files should be sorted to ensure a reliable repairing of the logs-files. The automatic decomposition can then be used directly on this software output files, but an additional sort is safer.
+The <i>csps-elphel-repair</i> software is used to repair most of the hardware malfunctions that appear in logs-files coming from <a href="http://www3.elphel.com/">Elphel</a> camera device during inappropriate usage. This software should be used on logs-file induced by the merge of logs-files coming from a single record session. Moreover, the merged logs-files should be sorted to ensure a reliable repairing of the logs-files. The automatic decomposition can then be used directly on this software output files, but an additional sort is safer.
 </p>
 
 <p align="justify">
