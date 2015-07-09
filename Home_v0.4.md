@@ -13,7 +13,7 @@ The main feature provided by <i>csps-suite</i> is the actual front-end to the <i
 * [csps-process - CSPS processing front-end](csps-process_v0.3)
 
 <p align="justify">
-The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in geodetic solution and in data geographic representation and management. Documentation of those features are given by the following pages :  
+The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in geodetic solutions and in data territorial representation and management. Documentation of those features are given by the following pages :  
 </p>
 
 * [csps-view - Results visualization](csps-view_v0.3)
