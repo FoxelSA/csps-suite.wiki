@@ -20,12 +20,6 @@ The following features exploits the CSPS processing results in differents contex
 * [csps-export - Results specific exportation](csps-export_v0.3)
 
 <p align="justify">
-The suite comes also with tools related to <a href="https://github.com/openMVG/openMVG/">OpenMVG</a> for a priori filtering of image pairs using camera inertial system. The following page give the documentation related to this feature : 
-</p>
-
-* [csps-frustum - Inertial image filtering](csps-frustum_v0.3)
-
-<p align="justify">
 Due to inevitable hardware malfunctions, the <i>csps-suite</i> provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 </p>
 
