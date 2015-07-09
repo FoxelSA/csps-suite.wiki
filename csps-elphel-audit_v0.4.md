@@ -42,7 +42,7 @@ Considering a logs-file coming form an <a href="http://www3.elphel.com/eyesis-4p
             Steps : 0000000000.000000 - 0000000000.999988
 
 <p align="justify">
-Considering the general information block, the first information give the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
+Considering the general information block, the first information gives the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
 </p>
 
 <p align="justify">
