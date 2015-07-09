@@ -1,10 +1,14 @@
 ## Overview
 
-The _csps-process_ software is the front-end to the CSPS library implemented in the [libcsps](https://github.com/FoxelSA/libcsps). It is responsible to make the link between processing structure, topology file and the library front-end function.
+<p align="justify">
+The <i>csps-process</i> software is the front-end to the CSPS library implemented in the <a href="https://github.com/FoxelSA/libcsps">libcsps</a>. It is responsible to make the link between processing structure, topology file and the library front-end function.
+</p>
 
 ## Usage
 
+<p align="justify">
 The _csps-process_ software expects the following arguments and parameters : 
+</p>
 
     --path -p
 
@@ -16,19 +20,27 @@ The _csps-process_ software expects the following arguments and parameters :
 
 ## Demonstration
 
+<p align="justify">
 This software is a simple front-end to CSPS implemented in libcsps. See [libcsps wiki](https://github.com/FoxelSA/libcsps/wiki) for more information on CSPS processing and topology files.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
+<p align="justify">
 The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
+<p align="justify">
 To install or uninstall the binaries on the local computer, use the commands :
+</p>
 
     # make install
     # make uninstall
