@@ -7,6 +7,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.4 (b0.4)**
 
 * [Home page of release 0.4 (v0.4)](Home_v0.4)
+* [csps-export](csps-export_v0.4)
 * [csps-process](csps-process_v0.4)
 * [csps-view](csps-view_v0.4)
 
