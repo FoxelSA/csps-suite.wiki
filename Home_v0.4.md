@@ -10,28 +10,28 @@ The <i>csps-suite</i> is dedicated to CSPS processing using <i>libcsps</i>. It p
 The main feature provided by <i>csps-suite</i> is the actual front-end to the <i>libcsps</i> that allows camera logs-files processing through CSPS library. This feature is documented on the following page : 
 </p>
 
-* [csps-process - CSPS processing front-end](csps-process_v0.3)
+* [CSPS processing front-end - csps-process](csps-process_v0.3)
 
 <p align="justify">
 The following features exploits the CSPS processing results in differents contexts. The processed data are mainly engaged in geodetic solutions and in data territorial representation and management. Documentation of those features are given by the following pages :  
 </p>
 
-* [csps-view - Results visualization](csps-view_v0.3)
-* [csps-export - Results specific exportation](csps-export_v0.3)
+* [Results visualization - csps-view](csps-view_v0.3)
+* [Results specific exportation - csps-export](csps-export_v0.3)
 
 <p align="justify">
 Due to inevitable hardware malfunctions, the <i>csps-suite</i> provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 </p>
 
-* [csps-elphel-audit - Auditing](csps-elphel-audit_v0.3)
-* [csps-elphel-cat - Content display](csps-elphel-cat_v0.3)
-* [csps-elphel-decompose - Automatic decomposition](csps-elphel-decompose_v0.3)
-* [csps-elphel-merge - Event records merging](csps-elphel-merge_v0.3)
-* [csps-elphel-repair - Event records repairing](csps-elphel-repair_v0.3)
-* [csps-elphel-sort - Event records sorting](csps-elphel-sort_v0.3)
+* [Auditing - csps-elphel-audit](csps-elphel-audit_v0.3)
+* [Content display - csps-elphel-cat](csps-elphel-cat_v0.3)
+* [Automatic decomposition - csps-elphel-decompose](csps-elphel-decompose_v0.3)
+* [Event records merging - csps-elphel-merge](csps-elphel-merge_v0.3)
+* [Event records repairing - csps-elphel-repair](csps-elphel-repair_v0.3)
+* [Event records sorting - csps-elphel-sort](csps-elphel-sort_v0.3)
 
 <p align="justify">
-Each of those tools can be used separately to realize specific task or to establish a different logs-files preparation strategy.
+Each of those tools can be used separately to realise specific task or to establish a different logs-files preparation strategy.
 </p>
 
 ## Development
