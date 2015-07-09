@@ -20,7 +20,7 @@ The following features exploits the CSPS processing results in differents contex
 * [Results specific exportation - csps-export](csps-export_v0.3)
 
 <p align="justify">
-Due to inevitable hardware malfunctions, the <i>csps-suite</i> provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
+In order to handle hardware inappropriate usage, the <i>csps-suite</i> provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 </p>
 
 * [Auditing of logs-files - csps-elphel-audit](csps-elphel-audit_v0.3)
