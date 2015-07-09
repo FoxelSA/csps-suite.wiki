@@ -1,12 +1,18 @@
 ## Overview
 
-The _csps-export_ software is used to convert data from processed CSPS structure into JSON file. The JSON file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize JSON fields that are modified by other softwares engage in camera raw data processing.
+<p align="justify">
+The <i>csps-export</i> software is used to convert data from processed CSPS structure into <i>JSON</i> file. The <i>JSON</i> file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize <i>JSON</i> fields that are modified by other softwares engage in camera raw data processing.
+</p>
 
-It is also designed to be able to consider a previous JSON file in order to update its content only considering the fields that are not modified by other softwares in order to update only CSPS related fields.
+<p align="justify">
+It is also designed to be able to consider a previous <i>JSON</i> file in order to update its content only considering the fields that are not modified by other softwares in order to update only CSPS related fields.
+</p>
 
 ## Usage
 
-The _csps-export_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
+<p align="justify">
+The <i>csps-export</i> software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
+</p>
 
     --path -p
 
@@ -17,7 +23,9 @@ The _csps-export_ software expects the following arguments and parameters. Start
     Path to the exportation file. This path can point to the previously
     created JSON file for update.
 
+<p align="justify">
 The CSPS tags specification are performed through the following arguments and parameters : 
+</p>
 
     --cam-tag -c, --cam-mod -m
 
@@ -41,7 +49,9 @@ The CSPS tags specification are performed through the following arguments and pa
 
 ## Demonstration
 
-Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained using _csps-export_ software : 
+<p align="justify">
+Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device in Geneva, the following JSON output is obtained using <i>csps-export</i> software : 
+</p>
 
     {
         "split":false,
@@ -99,21 +109,31 @@ Considering a CSPS-processed structure obtained using an [eyesis4pi](http://www3
     ]
     }
 
-The different fields are related to FOXEL specific data storage and processing architecture. The JSON contains an header that provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically [_rawdata-procedure_](https://github.com/FoxelSA/rawdata-procedures).
+<p align="justify">
+The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>.
+</p>
 
-The next field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamp seconds and microseconds parts, the camera position (WGS84) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate _null_.
+<p align="justify">
+The next field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamp seconds and microseconds parts, the camera position (<i>WGS84</i>) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate <i>null</i>.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
+<p align="justify">
 To install or uninstall the binaries on the local computer, use the commands :
+</p>
 
     # make install
     # make uninstall
