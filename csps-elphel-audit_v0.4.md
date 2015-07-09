@@ -1,10 +1,14 @@
 ## Overview
 
-The _csps-elphel-audit_, specific to [Elphel](http://www3.elphel.com/) manufacturer, allows to generate audits of camera logs-files provided after camera captures. The audit procedure consists in logs-files reading in order to extract important informations that describe the logs-files.
+<p align="justify">
+The <i>csps-elphel-audit</i>, specific to <a href="http://www3.elphel.com/">Elphel</a> manufacturer, allows to generate audits of camera logs-files provided after camera captures. The audit procedure consists in logs-files reading in order to extract important information that describe the logs-files.
+</p>
 
 ## Usage
 
-The _csps-elphel-audit_ software expects the following arguments and parameters : 
+<p align="justify">
+The <i>csps-elphel-audit</i> software expects the following arguments and parameters : 
+</p>
 
     --path -p
 
@@ -12,7 +16,9 @@ The _csps-elphel-audit_ software expects the following arguments and parameters 
 
 ## Demonstration
 
-Considering a logs-file coming form an [eyesis4pi](http://www3.elphel.com/eyesis-4pi) camera device, the audit process dumps the following information : 
+<p align="justify">
+Considering a logs-file coming form an <a href="http://www3.elphel.com/eyesis-4pi">eyesis4pi</a> camera device, the audit process dumps the following information : 
+</p>
 
     Auditing file capture_example.log-00001
         General information summary
@@ -35,21 +41,31 @@ Considering a logs-file coming form an [eyesis4pi](http://www3.elphel.com/eyesis
             Span  : 0000000243.996853
             Steps : 0000000000.000000 - 0000000000.999988
 
-Considering the general information block, the first informations give the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
+<p align="justify">
+Considering the general information block, the first information give the initial and final time, in human readable form, of camera trigger (master event) found in the logs-file. The size, in bytes, and the 64-congruence condition are then given. The number of complete records found in the log-file is finally displayed.
+</p>
 
-The next three information blocks are related to the three different logged events. In each block, the fields give initial and final timestamps, the time range and the minimum and maximum time interval between successive events of the same type. In the master information block, the _Synch_ field gives the initial master timestamp found in the logs-file and the time difference with its respective event-logger timestamp.
+<p align="justify">
+The next three information blocks are related to the three different logged events. In each block, the fields give initial and final timestamps, the time range and the minimum and maximum time interval between successive events of the same type. In the master information block, the <i>Synch</i> field gives the initial master timestamp found in the logs-file and the time difference with its respective event-logger timestamp.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
-To install or uninstall the binaries on the local computer, use the commands :
+<p align="justify">
+To install or uninstall the binaries on the local computer, use the commands : 
+</p>
 
     # make install
     # make uninstall
