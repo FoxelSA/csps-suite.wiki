@@ -23,9 +23,9 @@ The following features exploits the CSPS processing results in differents contex
 Due to inevitable hardware malfunctions, the <i>csps-suite</i> provides logs-files preparation softwares to solve every known hardware issues. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
 </p>
 
-* [Auditing - csps-elphel-audit](csps-elphel-audit_v0.3)
-* [Content display - csps-elphel-cat](csps-elphel-cat_v0.3)
-* [Automatic decomposition - csps-elphel-decompose](csps-elphel-decompose_v0.3)
+* [Auditing of logs-files - csps-elphel-audit](csps-elphel-audit_v0.3)
+* [Display of logs-files - csps-elphel-cat](csps-elphel-cat_v0.3)
+* [Event records decomposition - csps-elphel-decompose](csps-elphel-decompose_v0.3)
 * [Event records merging - csps-elphel-merge](csps-elphel-merge_v0.3)
 * [Event records repairing - csps-elphel-repair](csps-elphel-repair_v0.3)
 * [Event records sorting - csps-elphel-sort](csps-elphel-sort_v0.3)
