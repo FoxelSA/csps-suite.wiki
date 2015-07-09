@@ -21,7 +21,7 @@ The <i>csps-process</i> software expects the following arguments and parameters 
 ## Demonstration
 
 <p align="justify">
-This software is a simple front-end to CSPS implemented in <i>libcsps</i>. See <a href="https://github.com/FoxelSA/libcsps/wiki">libcsps wiki</a> for more information on CSPS processing and topology files.
+This software is a simple front-end to CSPS implemented in <i>libcsps</i>. See <a href="https://github.com/FoxelSA/libcsps/wiki"><i>libcsps</i> wiki</a> for more information on CSPS processing and topology files.
 </p>
 
 ## Compilation
