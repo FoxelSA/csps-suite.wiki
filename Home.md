@@ -1,4 +1,4 @@
-## Overview - csps-suite 0.4
+## Overview - csps-suite 0.4.1
 
 <p align="justify">
 The <i>csps-suite</i> is dedicated to CSPS processing using <i>libcsps</i>. It provides a serie of softwares used for camera logs-files preparation and validation according to manufacturers standards. It comes with a main software that is responsible of CSPS processing of the camera logs-files and also offers softwares for CSPS processing results visualization and exportation.
@@ -37,7 +37,7 @@ Each of those tools can be used separately to realise specific task or to establ
 ## Development
 
 <p align="justify">
-The <i>csps-suite</i> current release is 0.4 (v0.4). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/csps-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>csps-suite</i> current release is 0.4.1 (v0.4.1). The master branch contains the state of the current beta version. Read the <a href="https://github.com/FoxelSA/csps-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -78,7 +78,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/csps-suite.git --recursive
     $ cd csps-suite
-    $ git checkout v0.4
+    $ git checkout v0.4.1
 
 <p align="justify">
 To build sub-modules and binaries with make, use the command : 
