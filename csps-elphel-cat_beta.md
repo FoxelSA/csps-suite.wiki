@@ -38,11 +38,11 @@ The display arguments and parameters are :
     letters. 
 
     If letter 'i' appears in the string, the IMU events are displayed. The
-    same occurs for master and GPS events with letters 'm' and 'g', respectively.
-    If 'x' letter is given, the logs-file records are entirely dumped in ASCII
-    hexadecimal format. If 'a' letter is given, the records are printed as
-    character when printable. Otherwise, the software displays human readable
-    information about events.
+    same occurs for master and GPS events with letters 'm' and 'g',
+    respectively. If 'x' letter is given, the logs-file records are entirely
+    dumped in ASCII hexadecimal format. If 'a' letter is given, the records
+    are printed as character when printable. Otherwise, the software displays
+    human readable information about events.
 
     If letter 'o' is provided, the software display also unexpected events that
     can occurs when hardware is subject to temporary failure.
