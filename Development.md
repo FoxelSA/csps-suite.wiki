@@ -4,7 +4,11 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
-**Beta 0.4 (b0.4)**
+**Beta**
+
+* [csps-elphel-cat](csps-elphel-cat_beta)
+
+**Release 0.4 (b0.4)**
 
 * [Home page of release 0.4 (v0.4)](Home_v0.4)
 * [csps-elphel-audit](csps-elphel-audit_v0.4)
