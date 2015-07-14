@@ -111,7 +111,7 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
     }
 
 <p align="justify">
-The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides two fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>.
+The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>.
 </p>
 
 <p align="justify">
