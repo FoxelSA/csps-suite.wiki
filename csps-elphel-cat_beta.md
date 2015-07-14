@@ -44,8 +44,8 @@ The display arguments and parameters are :
     are printed as character when printable. Otherwise, the software displays
     human readable information about events.
 
-    If letter 'o' is provided, the software display also unexpected events that
-    can occurs when hardware is subject to temporary failure.
+    If letter 'o' is provided, the software display also unexpected events
+    that can occurs when hardware is subject to temporary failure.
 
 ## Demonstration
 
