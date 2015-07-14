@@ -56,6 +56,7 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
     {
         "split":false,
         "preview":null,
+        "trash":false,  (feature of release 0.4.1)
         "pose":
         [
         {
