@@ -127,11 +127,11 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
     }
 
 <p align="justify">
-The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>.
+The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer, from v0.4.2, indicating <i>GPS</i> signal availability and if the measure are manually specified.
 </p>
 
 <p align="justify">
-The next field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamp seconds and microseconds parts, the camera position (<i>WGS84</i>) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate <i>null</i>.
+The main field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamps seconds and microseconds parts, the camera position (<i>WGS84</i>) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate <i>null</i>.
 </p>
 
 ## Compilation
