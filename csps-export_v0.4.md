@@ -5,6 +5,10 @@ The <i>csps-export</i> software is used to convert data from processed CSPS stru
 </p>
 
 <p align="justify">
+In other word, the generated <i>JSON</i> file is used as the reference information of the camera captures of a given record segment. It is then considered as reference by interfaces for raw data management.
+</p>
+
+<p align="justify">
 It is also designed to be able to consider a previous <i>JSON</i> file in order to update its content only considering the fields that are not modified by other softwares in order to update only CSPS related fields.
 </p>
 
