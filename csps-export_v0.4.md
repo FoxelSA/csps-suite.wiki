@@ -117,7 +117,9 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
             ]
         },
         ...
-        ]
+        ],
+        "single":true, (v0.4.2)
+        "gps":true (v0.4.2)
     }
 
 <p align="justify">
