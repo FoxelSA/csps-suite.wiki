@@ -47,6 +47,16 @@ The CSPS stream tags specification are performed through the following arguments
     CSPS-tag of still range device and CSPS-module to consider for query
     on CSPS, respectively.
 
+<p align="justify">
+Missing <i>GPS</i> signal is managed using the following argument and parameter : 
+</p>
+
+    --forced -f
+
+    Allow to manually specify all the camera captures position using the
+    parameter that contains the longitude, latitude and altitude separated
+    by comas.
+
 ## Demonstration
 
 <p align="justify">
