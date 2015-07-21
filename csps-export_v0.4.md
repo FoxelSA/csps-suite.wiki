@@ -52,7 +52,7 @@ The CSPS stream tags specification are performed through the following arguments
     on CSPS, respectively.
 
 <p align="justify">
-Missing <i>GPS</i> signal is managed using the following argument and parameter : 
+Missing <i>GPS</i> signal can be managed using the following argument and parameter : 
 </p>
 
     --forced -f (v0.4.2)
