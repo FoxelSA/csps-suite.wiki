@@ -1,21 +1,30 @@
 ## Overview
 
 <p align="justify">
-The <i>csps-export</i> software is used to convert data from processed CSPS structure into <i>JSON</i> file. The <i>JSON</i> file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize <i>JSON</i> fields that are modified by other softwares engage in camera raw data processing.
-</p>
-
-<p align="justify">
-In other word, the generated <i>JSON</i> file is used as the reference information of the camera captures of a given record segment. It is then considered as reference by interfaces for raw data management.
+The <i>csps-export</i> software is used to convert data from processed CSPS structure into <i>JSON</i> file. The <i>JSON</i> file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize <i>JSON</i> fields that are modified by other softwares engage in camera raw data processing. In this way, the created <i>JSON</i> file is the reference used by raw data management interface.
 </p>
 
 <p align="justify">
 It is also designed to be able to consider a previous <i>JSON</i> file in order to update its content only considering the fields that are not modified by other softwares in order to update only CSPS related fields.
 </p>
 
+<p align="justify">
+When CSPS data are not available, the <i>csps-export</i> is also able to create template JSON file, containing empty fields, that can then be used by the raw data processing chain software to stores their specific information.
+</p>
+
 ## Usage
 
 <p align="justify">
-The <i>csps-export</i> software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
+The <i>csps-export</i> software expects the following arguments and parameters. Starting with the execution switches : 
+</p>
+
+    -template -l
+
+    If this execution switch is provided, the software creates an
+    template JSON file.
+
+<p align="justify">
+The stream arguments and parameters are : 
 </p>
 
     --path -p
@@ -24,8 +33,8 @@ The <i>csps-export</i> software expects the following arguments and parameters. 
 
     --export -e
 
-    Path to the exportation file. This path can point to the previously
-    created JSON file for update.
+    Path to the exportation file. This path can point to the 
+    previously created JSON file for update.
 
 <p align="justify">
 The CSPS stream tags specification are performed through the following arguments and parameters : 
@@ -33,23 +42,23 @@ The CSPS stream tags specification are performed through the following arguments
 
     --cam-tag -c, --cam-mod -m
 
-    CSPS-tag of the camera device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of the camera device and CSPS-module to consider for
+    query on CSPS, respectively.
 
     --gps-tag -g, --gps-mod -n
 
-    CSPS-tag of the GPS device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the GPS device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --imu-tag -i, --imu-mod -s
 
-    CSPS-tag of the IMU device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the IMU device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --still-tag -t, --still-mod -k
 
-    CSPS-tag of still range device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of still range device and CSPS-module to consider for
+    query on CSPS, respectively.
 
 <p align="justify">
 Missing <i>GPS</i> signal can be managed using the following argument and parameter : 
@@ -57,9 +66,9 @@ Missing <i>GPS</i> signal can be managed using the following argument and parame
 
     --forced -f
 
-    Allow to manually specify all the camera captures position using the
-    parameter that contains the longitude, latitude and altitude separated
-    by comas.
+    Allow to manually specify all the camera captures position using
+    the parameter that contains the longitude, latitude and altitude
+    separated by comas.
 
 ## Demonstration
 
