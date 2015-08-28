@@ -55,7 +55,7 @@ The CSPS stream tags specification are performed through the following arguments
 Missing <i>GPS</i> signal can be managed using the following argument and parameter : 
 </p>
 
-    --forced -f (v0.4.2)
+    --forced -f
 
     Allow to manually specify all the camera captures position using the
     parameter that contains the longitude, latitude and altitude separated
@@ -69,8 +69,8 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
 
     {
         "split":false,
-        "preview":false, (v0.4.2, previously "preview":null )
-        "trash":false,  (v0.4.1)
+        "preview":false,
+        "trash":false,
         "pose":
         [
         {
@@ -122,12 +122,12 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
         },
         ...
         ],
-        "single":true, (v0.4.2)
-        "gps":true (v0.4.2)
+        "single":true,
+        "gps":true
     }
 
 <p align="justify">
-The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer, from v0.4.2, indicating <i>GPS</i> signal availability and if the measure are manually specified.
+The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer indicating <i>GPS</i> signal availability and if the measure are manually specified.
 </p>
 
 <p align="justify">
