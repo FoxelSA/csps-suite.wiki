@@ -1,4 +1,4 @@
-## Overview - csps-suite 0.4.1
+## Overview - csps-suite 0.4
 
 <p align="justify">
 The <i>csps-suite</i> is dedicated to CSPS processing using <i>libcsps</i>. It provides a serie of softwares used for camera logs-files preparation and validation according to manufacturers standards. It comes with a main software that is responsible of CSPS processing of the camera logs-files and also offers softwares for CSPS processing results visualization and exportation.
@@ -17,7 +17,7 @@ The following features exploits the CSPS processing results in differents contex
 </p>
 
 * [Results visualization - csps-view](csps-view_v0.4)
-* [Results exportation - csps-export](csps-export_v0.4)
+* [Results exportation - csps-export (v0.4)](csps-export_v0.4)[(v0.4.1)](csps-export_v0.4.1)
 
 <p align="justify">
 In order to handle hardware inappropriate usage, the <i>csps-suite</i> provides logs-files analysis and repair softwares to solve every known hardware issues in this context. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
