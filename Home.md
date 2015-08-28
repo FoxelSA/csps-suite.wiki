@@ -17,7 +17,7 @@ The following features exploits the CSPS processing results in differents contex
 </p>
 
 * [Results visualization - csps-view](csps-view_v0.4)
-* [Results exportation - csps-export (v0.4)](csps-export_v0.4) - [(v0.4.1)](csps-export_v0.4.1)
+* [Results exportation - csps-export (v0.4)](csps-export_v0.4) - [(v0.4.1)](csps-export_v0.4.1) - [(v0.4.2)](csps-export_v0.4.2)
 
 <p align="justify">
 In order to handle hardware inappropriate usage, the <i>csps-suite</i> provides logs-files analysis and repair softwares to solve every known hardware issues in this context. A strategy of logs-files pre-processing have been established through the following series of softwares that are documented on their respective page : 
