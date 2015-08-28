@@ -24,7 +24,7 @@ In order to handle hardware inappropriate usage, the <i>csps-suite</i> provides 
 </p>
 
 * [Auditing of logs-files - csps-elphel-audit](csps-elphel-audit_v0.4)
-* [Display of logs-files - csps-elphel-cat](csps-elphel-cat_v0.4)
+* [Display of logs-files - csps-elphel-cat (v0.4)](csps-elphel-cat_v0.4) - [(v0.4.2)](csps-elphel-cat_v0.4)
 * [Event records decomposition - csps-elphel-decompose](csps-elphel-decompose_v0.4)
 * [Event records merging - csps-elphel-merge](csps-elphel-merge_v0.4)
 * [Event records repairing - csps-elphel-repair](csps-elphel-repair_v0.4)
