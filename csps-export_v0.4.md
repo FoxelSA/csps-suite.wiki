@@ -51,16 +51,6 @@ The CSPS stream tags specification are performed through the following arguments
     CSPS-tag of still range device and CSPS-module to consider for query
     on CSPS, respectively.
 
-<p align="justify">
-Missing <i>GPS</i> signal can be managed using the following argument and parameter : 
-</p>
-
-    --forced -f (v0.4.2)
-
-    Allow to manually specify all the camera captures position using the
-    parameter that contains the longitude, latitude and altitude separated
-    by comas.
-
 ## Demonstration
 
 <p align="justify">
@@ -69,8 +59,7 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
 
     {
         "split":false,
-        "preview":false, (v0.4.2, previously "preview":null )
-        "trash":false,  (v0.4.1)
+        "preview":null
         "pose":
         [
         {
@@ -122,12 +111,10 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
         },
         ...
         ],
-        "single":true, (v0.4.2)
-        "gps":true (v0.4.2)
     }
 
 <p align="justify">
-The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer, from v0.4.2, indicating <i>GPS</i> signal availability and if the measure are manually specified.
+The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>.
 </p>
 
 <p align="justify">
