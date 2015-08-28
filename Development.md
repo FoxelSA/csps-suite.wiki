@@ -14,7 +14,7 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.4 (v0.4)**
 
-* [Home page of release 0.4 (v0.4)](Home_v0.4)
+* [Home page of release 0.4 (v0.4)](Home)
 * [csps-elphel-audit](csps-elphel-audit_v0.4)
 * [csps-elphel-cat](csps-elphel-cat_v0.4)
 * [csps-elphel-decompose](csps-elphel-decompose_v0.4)
