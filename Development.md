@@ -8,6 +8,10 @@ This page gives access to development history. It gives the added features docum
 
 * [csps-elphel-cat](csps-elphel-cat_beta)
 
+**Release 0.4.2 (v0.4.2)**
+
+* [csps-export](csps-export_v0.4.2)
+
 **Release 0.4.1 (v0.4.1)**
 
 * [csps-export](csps-export_v0.4.1)
