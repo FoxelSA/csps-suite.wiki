@@ -109,6 +109,40 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
     }
 
 <p align="justify">
+Fields are related to FOXEL storage structure and raw data management. General field are available and are described here : 
+</p>
+
+    split : this field, related to Elphel manufacturer is used to
+    specify if raw files coming from the camera have been separated
+    in individual raw image files.
+
+    preview : this field indicates if captured image preview image
+    have been computed.
+
+    trash : this field indicates if raw image file integrity check
+    have been performed.
+
+    single : this field indicates if the GPS position of the images
+    have been forced manually.
+
+    gps : this field indicates if at least one raw image of the
+    sequence comes with a valid GPS position. If the field is set to
+    false, none of the image have a GPS position.
+
+<p align="justify">
+The rest of the file is occupied by the camera image, the camera <i>poses</i>, each element of the array giving the information for one particular pose. The fields of the array elements are described here : 
+</p>
+
+    still : this field indicates if the camera was immobile during
+    the acquisition of the pose.
+
+    ----------------------------------------------------------------
+    raw : this field indicates the state of the pose raw image
+    file(s). If the field indicates 'unknown', the pose have not
+    been checked. If 'valid' is indicated, the pose image file(s)
+    are 
+
+<p align="justify">
 The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer indicating <i>GPS</i> signal availability and if the measure are manually specified.
 </p>
 
