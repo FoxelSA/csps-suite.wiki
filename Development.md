@@ -4,12 +4,9 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
-**Beta 0.4.3**
-
-* [csps-elphel-cat](csps-elphel-cat_beta)
-
 **Release 0.4.2 (v0.4.2)**
 
+* [csps-elphel-cat](csps elphel cat_v0.4.2)
 * [csps-export](csps-export_v0.4.2)
 
 **Release 0.4.1 (v0.4.1)**
