@@ -116,7 +116,7 @@ Fields are related to FOXEL storage structure and raw data management. General f
     specify if raw files coming from the camera have been separated
     in individual raw image files.
 
-    preview : this field indicates if captured image preview image
+    preview : this field indicates if captured image preview files
     have been computed.
 
     trash : this field indicates if raw image file integrity check
@@ -143,7 +143,7 @@ The rest of the file is occupied by the camera images array, the <i>poses</i> ar
     (are) corrupted. If 'miss' is provided, the set of pose image
     files is not complete, the pose being considered as invalid.
 
-    sec/usec : those fields gives the UNIX timestamp and the
+    sec/usec : those fields provides the UNIX timestamps and the
     microseconds, when available, describing the camera pose capture
     time.
 
@@ -151,15 +151,15 @@ The rest of the file is occupied by the camera images array, the <i>poses</i> ar
     according to WGS84 standard. The longitude, latitude and
     altitude are given in this order. The last coordinates indicates
     the reliability of the position according to the position 
-    interpolation procedure.
+    interpolation procedure (low value are better).
 
     orientation : this field gives the orientation matrix of the
     pose according to local East-North-Up (ENU) frame. The last
     component gives the orientation reliability according to the
-    orientation interpolation procedure.
+    orientation interpolation procedure (low value are better).
 
 <p align="justify">
-When position or orientation are set to <i>null</i>, in simply means that the information is missing for the considered pose. 
+When position or orientation is set to <i>null</i>, it simply means that the information is missing for the considered pose. 
 </p>
 
 ## Compilation
