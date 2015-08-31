@@ -17,7 +17,7 @@ The specific <i>GPS</i> event records processing has to detect contiguous groups
 </p>
 
 <p align="justify">
-Master events are also subject to a specific filtering procedure. In some rare occasions, master timestamps are far away from their synchronization timestamp. In those cases, the events that carry such anomaly are simply removed from the logs-files.
+Master events are also subject to a specific filtering procedure. In some rare occasions, master timestamps are far away from their synchronization timestamps. In those cases, the events that carry such anomaly are simply removed from the logs-files.
 </p>
 
 ## Usage
@@ -56,7 +56,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
