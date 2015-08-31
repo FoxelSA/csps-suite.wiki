@@ -14,7 +14,7 @@ The <i>csps-elphel-cat</i> software is also used, through switch specification, 
 The <i>csps-elphel-cat</i> software expects the following switches, arguments and parameters. Starting with the execution switches : 
 </p>
 
-    --marker -m (execution swicth)
+    --marker -m
 
     If this argument is detected in the arguments list, the software
     dumps only the first detected camera trigger unix timestamp. For
@@ -34,18 +34,20 @@ The display arguments and parameters are :
 
     --flag -f
 
-    The flag parameter is a string composed with the i, m, g, o, x and a
-    letters. 
+    The flag parameter is a string composed with the i, m, g, o, x 
+    and a letters. 
 
-    If letter 'i' appears in the string, the IMU events are displayed. The
-    same occurs for master and GPS events with letters 'm' and 'g',
-    respectively. If 'x' letter is given, the logs-file records are entirely
-    dumped in ASCII hexadecimal format. If 'a' letter is given, the records
-    are printed as character when printable. Otherwise, the software displays
-    human readable information about events.
+    If letter 'i' appears in the string, the IMU events are 
+    displayed. The same occurs for master and GPS events with 
+    letters 'm' and 'g', respectively. If 'x' letter is given, the
+    logs-file records are entirely dumped in ASCII hexadecimal
+    format. If 'a' letter is given, the records are printed as 
+    character when printable. Otherwise, the software displays human
+    readable information about events.
 
-    If letter 'o' is provided, the software display also unexpected events
-    that can occurs when hardware is subject to temporary failure.
+    If letter 'o' is provided, the software display also unexpected
+    events that can occurs when hardware is subject to temporary
+    failure.
 
 ## Demonstration
 
@@ -61,7 +63,7 @@ Considering a logs-file coming from an <a href="http://www3.elphel.com/eyesis-4p
     ...
 
 <p align="justify">
-where the two timestamps are the event-logger timestamp and the master timestamp (camera trigger), respectively. If the software is called using <i>img</i> as <i>flag</i> parameter, the result is : 
+where the two timestamps are the event-logger timestamps and the master timestamps (camera trigger), respectively. If the software is called using <i>img</i> as <i>flag</i> parameter, the result is : 
 </p>
 
     ...
@@ -74,7 +76,7 @@ where the two timestamps are the event-logger timestamp and the master timestamp
     ...
 
 <p align="justify">
-where the <i>GPS</i> events are displayed with event-logger timestamp and <i>NMEA</i> sentence when <i>IMU</i> events are dumped with event-logger timestamp only.
+where the <i>GPS</i> events are displayed with event-logger timestamps and <i>NMEA</i> sentence when <i>IMU</i> events are dumped with event-logger timestamps only.
 </p>
 
 ## Compilation
@@ -86,7 +88,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
