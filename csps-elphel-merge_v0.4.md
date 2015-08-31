@@ -16,7 +16,7 @@ The <i>csps-elphel-merge</i> software expects the following stream arguments and
 
     --destination -d
 
-    Path to the directory that recieves the merged logs-files.
+    Path to the directory that receives the merged logs-files.
 
 ## Demonstration
 
@@ -43,7 +43,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
