@@ -109,7 +109,7 @@ Considering a CSPS-processed structure obtained using an <a href="http://www3.el
     }
 
 <p align="justify">
-Fields are related to FOXEL storage structure and raw data management. General field are available and are described here : 
+Fields are related to FOXEL storage structure and raw data management. General fields are available and are described here : 
 </p>
 
     split : this field, related to Elphel manufacturer is used to
