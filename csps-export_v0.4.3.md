@@ -20,7 +20,7 @@ The <i>csps-export</i> software expects the following arguments and parameters. 
 
     -template -l
 
-    If this execution switch is provided, the software creates an
+    If this execution switch is provided, the software creates a
     template JSON file.
 
 <p align="justify">
