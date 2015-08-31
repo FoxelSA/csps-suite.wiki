@@ -34,7 +34,7 @@ The stream arguments and parameters are :
     --export -e
 
     Path to the exportation file. This path can point to the 
-    previously created JSON file for update.
+    previously created JSON file to update its content.
 
 <p align="justify">
 The CSPS stream tags specification are performed through the following arguments and parameters : 
