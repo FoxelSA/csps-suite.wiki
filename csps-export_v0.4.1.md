@@ -24,8 +24,8 @@ The <i>csps-export</i> software expects the following arguments and parameters. 
 
     --export -e
 
-    Path to the exportation file. This path can point to the previously
-    created JSON file for update.
+    Path to the exportation file. This path can point to the
+    previously created JSON file for update.
 
 <p align="justify">
 The CSPS stream tags specification are performed through the following arguments and parameters : 
@@ -33,23 +33,23 @@ The CSPS stream tags specification are performed through the following arguments
 
     --cam-tag -c, --cam-mod -m
 
-    CSPS-tag of the camera device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of the camera device and CSPS-module to consider for 
+    query on CSPS, respectively.
 
     --gps-tag -g, --gps-mod -n
 
-    CSPS-tag of the GPS device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the GPS device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --imu-tag -i, --imu-mod -s
 
-    CSPS-tag of the IMU device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the IMU device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --still-tag -t, --still-mod -k
 
-    CSPS-tag of still range device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of still range device and CSPS-module to consider for
+    query on CSPS, respectively.
 
 ## Demonstration
 
@@ -133,7 +133,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
