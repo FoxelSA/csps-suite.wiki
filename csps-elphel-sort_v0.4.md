@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>csps-elphel-sort</i> software is used to sort event records of logs-files coming from <a href="http://www3.elphel.com/">Elphel</a> camera devices according to their timestamp, in growing order. Event records are considered only through their timestamp without distinguishing their type. A sequential implementation of merge-sort is used to sort events records efficiently.
+The <i>csps-elphel-sort</i> software is used to sort event records of logs-files coming from <a href="http://www3.elphel.com/">Elphel</a> camera devices according to their timestamps, in growing order. Event records are considered only through their timestamps without distinguishing their type. A sequential implementation of merge-sort is used to sort events records efficiently.
 </p>
 
 ## Usage
@@ -34,7 +34,7 @@ The following terminal output of the software is obtained considering logs-files
     ...
 
 <p align="justify">
-The exported logs-files contain the exact same event records as their corresponding source logs-file but sorted in growing order according to their timestamp.
+The exported logs-files contain the exact same event records as their corresponding source logs-file but sorted in growing order according to their timestamps.
 </p>
 
 ## Compilation
@@ -46,7 +46,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the <i>csps-suite</i> main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
