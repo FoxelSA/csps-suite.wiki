@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>csps-export</i> software is used to convert data from processed CSPS structure into <i>JSON</i> file. The <i>JSON</i> file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize <i>JSON</i> fields that are modified by other softwares engage in camera raw data processing. In this way, the created <i>JSON</i> file is the reference used by raw data management interface.
+The <i>csps-export</i> software is used to convert data from processed CSPS structure into <i>JSON</i> file. The <i>JSON</i> file contains general information on considered CSPS processed structure and information about each camera capture such as position and orientation. It also initialize <i>JSON</i> fields that are modified by other softwares engage in camera raw data processing. In this way, the <i>JSON</i> file is the reference used for raw data management interface.
 </p>
 
 <p align="justify">
