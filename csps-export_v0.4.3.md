@@ -130,24 +130,36 @@ Fields are related to FOXEL storage structure and raw data management. General f
     false, none of the image have a GPS position.
 
 <p align="justify">
-The rest of the file is occupied by the camera image, the camera <i>poses</i>, each element of the array giving the information for one particular pose. The fields of the array elements are described here : 
+The rest of the file is occupied by the camera images array, the <i>poses</i> array, each element of this array giving the information for one particular pose. The fields of the array elements are described here : 
 </p>
 
     still : this field indicates if the camera was immobile during
     the acquisition of the pose.
 
-    ----------------------------------------------------------------
     raw : this field indicates the state of the pose raw image
     file(s). If the field indicates 'unknown', the pose have not
     been checked. If 'valid' is indicated, the pose image file(s)
-    are 
+    is (are) valid. If 'trash' is given, the pose image file(s) is
+    (are) corrupted. If 'miss' is provided, the set of pose image
+    files is not complete, the pose being considered as invalid.
+
+    sec/usec : those fields gives the UNIX timestamp and the
+    microseconds, when available, describing the camera pose capture
+    time.
+
+    position : the position field gives the GPS position of the pose
+    according to WGS84 standard. The longitude, latitude and
+    altitude are given in this order. The last coordinates indicates
+    the reliability of the position according to the position 
+    interpolation procedure.
+
+    orientation : this field gives the orientation matrix of the
+    pose according to local East-North-Up (ENU) frame. The last
+    component gives the orientation reliability according to the
+    orientation interpolation procedure.
 
 <p align="justify">
-The different fields are related to FOXEL specific data storage and processing architecture. The <i>JSON</i> contains an header that provides three fields indicating the state of the data in FOXEL structure that are updated by other data processing softwares, typically <a href="https://github.com/FoxelSA/rawdata-procedures">rawdata-procedure</a>. It also contains a footer indicating <i>GPS</i> signal availability and if the measure are manually specified.
-</p>
-
-<p align="justify">
-The main field is an array of object each related to a single camera capture. It contains information about qualitative information on camera device motion, capture file state, the capture timestamps seconds and microseconds parts, the camera position (<i>WGS84</i>) and the camera orientation matrix. If the position or orientation of the camera is not available, the fields indicate <i>null</i>.
+When position or orientation are set to <i>null</i>, in simply means that the information is missing for the considered pose. 
 </p>
 
 ## Compilation
